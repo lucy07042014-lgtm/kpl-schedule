@@ -413,6 +413,10 @@
 		<title lang="zh">中华人民共和国国歌</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
+<programme channel="CCTV1" start="20261202060000 +0800" stop="20261202070000 +0800">
+		<title lang="zh">朝闻天下</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
 <programme channel="CCTV10" start="20261130162600 +0800" stop="20261130172600 +0800">
 		<title lang="zh">自然传奇</title>
 		<desc lang="zh">欢迎使用</desc>
@@ -617,6 +621,10 @@
 		<title lang="zh">中华人民共和国国歌</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
+<programme channel="CCTV10" start="20261202060000 +0800" stop="20261202061000 +0800">
+		<title lang="zh">读书</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
 <programme channel="CCTV11" start="20261130171300 +0800" stop="20261130180300 +0800">
 		<title lang="zh">天龙八部(34)</title>
 		<desc lang="zh">欢迎使用</desc>
@@ -735,6 +743,14 @@
 	</programme>
 <programme channel="CCTV11" start="20261202003400 +0800" stop="20261202060000 +0800">
 		<title lang="zh">再见</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="CCTV11" start="20261202060000 +0800" stop="20261202060600 +0800">
+		<title lang="zh">中华人民共和国国歌</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="CCTV11" start="20261202060600 +0800" stop="20261202071800 +0800">
+		<title lang="zh">青春戏苑：青春遇见古戏楼(4)</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
 <programme channel="CCTV12" start="20261130161300 +0800" stop="20261130164800 +0800">
@@ -937,8 +953,8 @@
 		<title lang="zh">中华人民共和国国歌</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
-<programme channel="CCTV13" start="20261130160000 +0800" stop="20261130170000 +0800">
-		<title lang="zh">新闻直播间</title>
+<programme channel="CCTV12" start="20261202060000 +0800" stop="20261202063300 +0800">
+		<title lang="zh">法律讲堂</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
 <programme channel="CCTV13" start="20261130170000 +0800" stop="20261130180000 +0800">
@@ -1193,6 +1209,10 @@
 		<title lang="zh">中华人民共和国国歌</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
+<programme channel="CCTV13" start="20261202060000 +0800" stop="20261202070000 +0800">
+		<title lang="zh">朝闻天下</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
 <programme channel="CCTV14" start="20261130170000 +0800" stop="20261130171500 +0800">
 		<title lang="zh">新闻袋袋裤</title>
 		<desc lang="zh">欢迎使用</desc>
@@ -1317,6 +1337,10 @@
 		<title lang="zh">中华人民共和国国歌</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
+<programme channel="CCTV14" start="20261202060000 +0800" stop="20261202063500 +0800">
+		<title lang="zh">风车剧场</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
 <programme channel="CCTV15" start="20261130171000 +0800" stop="20261130182500 +0800">
 		<title lang="zh">精彩音乐汇</title>
 		<desc lang="zh">欢迎使用</desc>
@@ -1425,8 +1449,8 @@
 		<title lang="zh">中华人民共和国国歌</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
-<programme channel="CCTV16" start="20261130160000 +0800" stop="20261130170000 +0800">
-		<title lang="zh">2026中国网球巡回赛职业级总决赛</title>
+<programme channel="CCTV15" start="20261202060000 +0800" stop="20261202070400 +0800">
+		<title lang="zh">精彩音乐汇</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
 <programme channel="CCTV16" start="20261130170000 +0800" stop="20261130183000 +0800">
@@ -1837,8 +1861,8 @@
 		<title lang="zh">田园特供：乡村达人秀(11)</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
-<programme channel="CCTV2" start="20261130160000 +0800" stop="20261130170000 +0800">
-		<title lang="zh">正点财经</title>
+<programme channel="CCTV17" start="20261202060400 +0800" stop="20261202063000 +0800">
+		<title lang="zh">田园帮帮团</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
 <programme channel="CCTV2" start="20261130170000 +0800" stop="20261130173300 +0800">
@@ -2257,6 +2281,10 @@
 		<title lang="zh">国音正青春(5)</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
+<programme channel="CCTV3" start="20261202060800 +0800" stop="20261202065900 +0800">
+		<title lang="zh">我的艺术清单</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
 <programme channel="CCTV4" start="20261130162300 +0800" stop="20261130171500 +0800">
 		<title lang="zh">人民的选择(23)</title>
 		<desc lang="zh">欢迎使用</desc>
@@ -2529,6 +2557,10 @@
 		<title lang="zh">走遍中国</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
+<programme channel="CCTV4" start="20261202060000 +0800" stop="20261202063000 +0800">
+		<title lang="zh">海峡两岸</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
 <programme channel="CCTV5" start="20261130163000 +0800" stop="20261130173000 +0800">
 		<title lang="zh">运动一起赢</title>
 		<desc lang="zh">欢迎使用</desc>
@@ -2689,6 +2721,10 @@
 		<title lang="zh">中华人民共和国国歌</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
+<programme channel="CCTV5" start="20261202060000 +0800" stop="20261202063000 +0800">
+		<title lang="zh">2026/2027英超联赛第8轮集锦</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
 <programme channel="CCTV5+" start="20261130163000 +0800" stop="20261130173000 +0800">
 		<title lang="zh">2026年世界举重锦标赛</title>
 		<desc lang="zh">欢迎使用</desc>
@@ -2803,6 +2839,10 @@
 	</programme>
 <programme channel="CCTV5+" start="20261202040000 +0800" stop="20261202060000 +0800">
 		<title lang="zh">2026澳大利亚网球公开赛男单决赛</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="CCTV5+" start="20261202060000 +0800" stop="20261202073000 +0800">
+		<title lang="zh">2026年世界田联钻石联赛厦门站</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
 <programme channel="CCTV6" start="20261130161000 +0800" stop="20261130161700 +0800">
@@ -3223,6 +3263,14 @@
 	</programme>
 <programme channel="CCTV7" start="20261202004800 +0800" stop="20261202060200 +0800">
 		<title lang="zh">再见</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="CCTV7" start="20261202060200 +0800" stop="20261202060300 +0800">
+		<title lang="zh">中华人民共和国国歌</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="CCTV7" start="20261202060300 +0800" stop="20261202063300 +0800">
+		<title lang="zh">军事纪实</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
 <programme channel="CCTV8" start="20261130161900 +0800" stop="20261130162400 +0800">
@@ -4925,8 +4973,8 @@
 		<title lang="zh">纪录片</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
-<programme channel="四川卫视" start="20261130160200 +0800" stop="20261130170200 +0800">
-		<title lang="zh">血色黎明(17)</title>
+<programme channel="吉林卫视" start="20261202060400 +0800" stop="20261202061400 +0800">
+		<title lang="zh">纪录片</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
 <programme channel="四川卫视" start="20261130170200 +0800" stop="20261130180000 +0800">
@@ -5233,6 +5281,10 @@
 		<title lang="zh">医探究竟</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
+<programme channel="天津卫视" start="20261202060400 +0800" stop="20261202061200 +0800">
+		<title lang="zh">纪录片</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
 <programme channel="宁夏卫视" start="20261130162700 +0800" stop="20261130171500 +0800">
 		<title lang="zh">叛逆者(1)</title>
 	</programme>
@@ -5475,6 +5527,10 @@
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
 <programme channel="安徽卫视" start="20261202053500 +0800" stop="20261202060500 +0800">
+		<title lang="zh">超级新闻场</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="安徽卫视" start="20261202060500 +0800" stop="20261202063000 +0800">
 		<title lang="zh">超级新闻场</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
@@ -6631,6 +6687,10 @@
 		<title lang="zh">中华书院</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
+<programme channel="江苏卫视" start="20261202060600 +0800" stop="20261202063100 +0800">
+		<title lang="zh">约见名医</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
 <programme channel="江西卫视" start="20261130163300 +0800" stop="20261130172500 +0800">
 		<title lang="zh">神枪(19)</title>
 		<desc lang="zh">欢迎使用</desc>
@@ -6749,6 +6809,10 @@
 	</programme>
 <programme channel="江西卫视" start="20261202012000 +0800" stop="20261202060000 +0800">
 		<title lang="zh">停机检修</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="江西卫视" start="20261202060000 +0800" stop="20261202060100 +0800">
+		<title lang="zh">晨曲</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
 <programme channel="河北卫视" start="20261130164000 +0800" stop="20261130174500 +0800">
@@ -8075,6 +8139,10 @@
 		<title lang="zh">新闻大求真</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
+<programme channel="湖南卫视" start="20261202060000 +0800" stop="20261202070000 +0800">
+		<title lang="zh">岳麓书院</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
 <programme channel="甘肃卫视" start="20261130181000 +0800" stop="20261130183000 +0800">
 		<title lang="zh">今日聚焦</title>
 		<desc lang="zh">欢迎使用</desc>
@@ -8242,12 +8310,6 @@
 <programme channel="甘肃卫视" start="20261202045200 +0800" stop="20261202052200 +0800">
 		<title lang="zh">纪录30分</title>
 		<desc lang="zh">欢迎使用</desc>
-	</programme>
-<programme channel="西藏卫视" start="20261130160200 +0800" stop="20261130160300 +0800">
-		<title lang="zh">宣传片</title>
-	</programme>
-<programme channel="西藏卫视" start="20261130160300 +0800" stop="20261130164800 +0800">
-		<title lang="zh">沉默的荣耀(28)</title>
 	</programme>
 <programme channel="西藏卫视" start="20261130164800 +0800" stop="20261130165100 +0800">
 		<title lang="zh">宣传片</title>
@@ -8609,10 +8671,6 @@
 <programme channel="西藏卫视" start="20261201235000 +0800" stop="20261202000000 +0800">
 		<title lang="zh">九个弹孔(10)</title>
 	</programme>
-<programme channel="贵州卫视" start="20261130160600 +0800" stop="20261130163600 +0800">
-		<title lang="zh">英雄儿女(中)</title>
-		<desc lang="zh">欢迎使用</desc>
-	</programme>
 <programme channel="贵州卫视" start="20261130163600 +0800" stop="20261130164800 +0800">
 		<title lang="zh">栏目</title>
 		<desc lang="zh">欢迎使用</desc>
@@ -8775,6 +8833,10 @@
 	</programme>
 <programme channel="贵州卫视" start="20261202000000 +0800" stop="20261202003000 +0800">
 		<title lang="zh">贵州新闻联播</title>
+		<desc lang="zh">欢迎使用</desc>
+	</programme>
+<programme channel="贵州卫视" start="20261202060000 +0800" stop="20261202063500 +0800">
+		<title lang="zh">纪录片</title>
 		<desc lang="zh">欢迎使用</desc>
 	</programme>
 <programme channel="辽宁卫视" start="20261130173000 +0800" stop="20261130180000 +0800">
