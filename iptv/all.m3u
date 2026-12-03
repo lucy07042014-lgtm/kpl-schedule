@@ -1,108 +1,104 @@
 #EXTM3U
 # x-tvg-url="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/epg.xml"
-#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chb03b32d2.png" group-title="央视" resolution="1080p",CCTV1
-http://101.66.194.188:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch4b3be762.png" group-title="央视",CCTV2
-http://173.208.212.130:8181/720p/cctv2.m3u8
-#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch1f98343f.png" group-title="央视",CCTV3
-http://124.228.160.3:9901/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chb03b32d2.png" group-title="央视",CCTV1
+http://38.75.136.137:98/gslb/dsdqbv/cctv1hd.m3u8?auth=test20251009
+#EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch4b3be762.png" group-title="央视" resolution="1080p",CCTV2
+http://113.90.154.189:9901/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+#EXTINF:-1 tvg-id="CCTV3" tvg-name="CCTV3" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch1f98343f.png" group-title="央视" resolution="1080p",CCTV3
+http://222.223.41.27:8888/hls/3/index.m3u8
 #EXTINF:-1 tvg-id="CCTV4" tvg-name="CCTV4" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch6d56ef66.png" group-title="央视" resolution="1080p",CCTV4
-http://58.54.146.106:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+http://222.223.41.27:8888/hls/4/index.m3u8
 #EXTINF:-1 tvg-id="CCTV5" tvg-name="CCTV5" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/cha42ab373.png" group-title="央视" resolution="1080p",CCTV5
-http://120.40.39.246:352/newlive/live/hls/5/live.m3u8
-#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chb4774852.png" group-title="央视" resolution="1080p",CCTV5+
-http://58.54.146.106:85/tsfile/live/1003_1.m3u8?key=txiptv&playlive=1&authid=0
+http://101.66.194.217:9901/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="CCTV5+" tvg-name="CCTV5+" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chb4774852.png" group-title="央视",CCTV5+
+http://124.228.160.3:9901/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV6" tvg-name="CCTV6" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chb079ce02.png" group-title="央视" resolution="1080p",CCTV6
-http://110.72.84.64:808/hls/39/index.m3u8
+http://101.66.194.217:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CCTV7" tvg-name="CCTV7" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch3da87c00.png" group-title="央视" resolution="1080p",CCTV7
-http://221.7.175.154:8445/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+http://101.66.194.217:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CCTV8" tvg-name="CCTV8" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch18ef47d0.png" group-title="央视" resolution="1080p",CCTV8
-http://120.40.39.246:352/newlive/live/hls/9/live.m3u8
+http://101.66.195.58:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="CCTV9" tvg-name="CCTV9" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch2b971320.png" group-title="央视" resolution="1080p",CCTV9
-http://101.66.194.217:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
+http://113.90.154.189:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV10" tvg-name="CCTV10" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch20ea457c.png" group-title="央视" resolution="1080p",CCTV10
-http://101.66.198.250:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
+http://58.56.162.102:4466/newlive/live/hls/11/live.m3u8
 #EXTINF:-1 tvg-id="CCTV11" tvg-name="CCTV11" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch25df4bf8.png" group-title="央视" resolution="1080p",CCTV11
-http://58.54.146.106:85/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV12" tvg-name="CCTV12" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chce865bcd.png" group-title="央视" resolution="1080p",CCTV12
-http://101.66.194.188:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
+http://113.90.154.189:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV13" tvg-name="CCTV13" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chf80a8ef6.png" group-title="央视" resolution="1080p",CCTV13
-http://101.66.194.217:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
+http://49.70.189.149:60001/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV14" tvg-name="CCTV14" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch97726985.png" group-title="央视" resolution="1080p",CCTV14
-http://101.66.194.188:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
+http://113.90.154.189:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV15" tvg-name="CCTV15" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chf61ae5da.png" group-title="央视" resolution="1080p",CCTV15
-http://115.57.90.137:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-id="CCTV16" tvg-name="CCTV16" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch21d915a9.png" group-title="央视",CCTV16
-http://38.75.136.137:98/gslb/dsdqbv/cctv16hd.m3u8?auth=test20251009
+http://113.90.154.189:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch04446277.png" group-title="央视" resolution="1080p",CCTV17
-http://113.90.154.189:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0
+http://221.7.175.154:8445/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chefe86954.png" group-title="卫视" resolution="1080p",安徽卫视
 http://123.138.216.44:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="北京卫视" tvg-name="北京卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chdbd82949.png" group-title="卫视" resolution="1080p",北京卫视
-http://58.54.146.106:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="兵团卫视" tvg-name="兵团卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chc78d18de.png" group-title="卫视" resolution="1080p",兵团卫视
-http://221.7.175.154:8445/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0
+http://222.71.55.147:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="重庆卫视" tvg-name="重庆卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch9118925c.png" group-title="卫视" resolution="1080p",重庆卫视
-http://221.7.175.154:8445/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0
+http://101.66.199.139:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chc7f986de.png" group-title="卫视" resolution="1080p",东方卫视
-http://101.66.194.217:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0
+http://221.7.175.154:8445/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/che1345e4d.png" group-title="卫视" resolution="1080p",东南卫视
-http://58.56.162.102:4466/newlive/live/hls/28/live.m3u8
-#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch5a12578a.png" group-title="卫视" resolution="1080p",甘肃卫视
-http://58.56.162.102:4466/newlive/live/hls/46/live.m3u8
+http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+#EXTINF:-1 tvg-id="甘肃卫视" tvg-name="甘肃卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch5a12578a.png" group-title="卫视",甘肃卫视
+https://live.gstv.com.cn/live/oxfhvoy.m3u8
 #EXTINF:-1 tvg-id="广东卫视" tvg-name="广东卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch6d7aaef9.png" group-title="卫视" resolution="1080p",广东卫视
-http://101.66.194.217:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0
+http://101.66.199.40:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="广西卫视" tvg-name="广西卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch89348f57.png" group-title="卫视" resolution="1080p",广西卫视
-http://115.57.90.137:85/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0
+http://221.7.175.154:8445/tsfile/live/0113_2.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="贵州卫视" tvg-name="贵州卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch32fb6548.png" group-title="卫视" resolution="1080p",贵州卫视
-http://58.56.162.102:4466/newlive/live/hls/41/live.m3u8
+http://101.66.194.188:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="海南卫视" tvg-name="海南卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch7005fa9c.png" group-title="卫视" resolution="1080p",海南卫视
-http://110.72.84.64:808/hls/1/index.m3u8
+http://110.72.84.44:808/hls/1/index.m3u8
 #EXTINF:-1 tvg-id="河北卫视" tvg-name="河北卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chcdf99a22.png" group-title="卫视" resolution="1080p",河北卫视
-http://221.7.175.154:8445/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
+http://101.66.199.139:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="河南卫视" tvg-name="河南卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch636b5001.png" group-title="卫视" resolution="1080p",河南卫视
-http://101.66.194.217:9901/tsfile/live/0139_1.m3u8?key=txiptv&playlive=0&authid=0
+http://221.7.175.154:8445/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="黑龙江卫视" tvg-name="黑龙江卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch57bac72b.png" group-title="卫视" resolution="1080p",黑龙江卫视
-http://118.122.144.115:8888/newlive/live/hls/38/live.m3u8
+http://101.66.199.139:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="湖北卫视" tvg-name="湖北卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch0b9138d1.png" group-title="卫视" resolution="1080p",湖北卫视
-http://120.40.39.246:352/newlive/live/hls/36/live.m3u8
+http://101.66.199.139:9901/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch744831a5.png" group-title="卫视" resolution="1080p",湖南卫视
 http://221.7.175.154:8445/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="吉林卫视" tvg-name="吉林卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/cha0a7f1f6.png" group-title="卫视" resolution="1080p",吉林卫视
 http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chb17174f8.png" group-title="卫视" resolution="1080p",江苏卫视
-http://221.7.175.154:8445/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+http://101.66.195.58:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="江西卫视" tvg-name="江西卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch90e08531.png" group-title="卫视" resolution="1080p",江西卫视
-http://sagrad.org:8181/3m1080p/jxws.m3u8
+http://112.27.5.218:9901/tsfile/live/faacts/0138_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="辽宁卫视" tvg-name="辽宁卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chd22f8132.png" group-title="卫视" resolution="1080p",辽宁卫视
-http://101.66.194.217:9901/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
+http://112.123.243.37:50085/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="内蒙古卫视" tvg-name="内蒙古卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch7e82c9d6.png" group-title="卫视" resolution="1080p",内蒙古卫视
 http://222.71.55.147:9901/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="宁夏卫视" tvg-name="宁夏卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch49e0a9f4.png" group-title="卫视" resolution="1080p",宁夏卫视
-http://222.71.55.147:85/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
+http://120.198.86.186:9901/tsfile/live/1088_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="青海卫视" tvg-name="青海卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch3f7eec5d.png" group-title="卫视" resolution="1080p",青海卫视
-http://38.75.136.137:98/gslb/dsdqpub/qhws.m3u8?auth=testpub
-#EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch86685557.png" group-title="卫视",三沙卫视
-http://107.150.60.122/live/ssws.m3u8
+http://58.56.162.102:4466/newlive/live/hls/42/live.m3u8
 #EXTINF:-1 tvg-id="山东卫视" tvg-name="山东卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chb46881ea.png" group-title="卫视" resolution="1080p",山东卫视
-http://101.66.194.217:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
-#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch8053b52c.png" group-title="卫视" resolution="1080p",山西卫视
-http://119.39.9.8:9901/tsfile/live/0118_1.m3u8
+http://101.66.199.139:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
+#EXTINF:-1 tvg-id="山西卫视" tvg-name="山西卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch8053b52c.png" group-title="卫视",山西卫视
+http://112.123.243.37:50085/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="陕西卫视" tvg-name="陕西卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch414212b7.png" group-title="卫视" resolution="1080p",陕西卫视
 http://222.71.55.147:85/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="深圳卫视" tvg-name="深圳卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/cha8b8a9ff.png" group-title="卫视" resolution="1080p",深圳卫视
-http://63.141.230.178:82/gslb/zbdq5.m3u8?id=szwshd
+http://yncbn.ks-cdn.gitv.tv/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8
 #EXTINF:-1 tvg-id="四川卫视" tvg-name="四川卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chde754ab4.png" group-title="卫视" resolution="1080p",四川卫视
-http://101.66.194.217:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
+http://101.66.199.139:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="天津卫视" tvg-name="天津卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch1c3dbc26.png" group-title="卫视" resolution="1080p",天津卫视
-http://221.7.175.154:8445/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+http://49.66.187.254:60001/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="西藏卫视" tvg-name="西藏卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chb89f8a91.png" group-title="卫视" resolution="1080p",西藏卫视
-http://222.71.55.147:85/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0
+http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="新疆卫视" tvg-name="新疆卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/chaa785a8e.png" group-title="卫视" resolution="1080p",新疆卫视
-http://222.71.55.147:9901/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0
+http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-id="延边卫视" tvg-name="延边卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch41ab7352.png" group-title="卫视" resolution="1080p",延边卫视
 https://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/ch91b75801.png" group-title="卫视",云南卫视
-http://107.150.60.122/live/ynwshd.m3u8
+http://119.39.9.8:9901/tsfile/live/0119_1.m3u8?key=txiptv&playlive=0&authid=0
 #EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://lucy07042014-lgtm.github.io/kpl-schedule/iptv/logo/che78a5497.png" group-title="卫视" resolution="1080p",浙江卫视
-http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+http://101.66.199.139:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
