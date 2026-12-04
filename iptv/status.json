@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-04T04:35:31.974Z",
+  "time": "2026-12-04T12:36:21.145Z",
   "sources": {
     "bestfan-cctv": 178,
     "bestfan-prov": 223,
@@ -8,71 +8,71 @@
   "raw": 524,
   "afterFilter": 383,
   "probed": 383,
-  "passed": 289,
+  "passed": 272,
   "final": 51,
   "channels": [
     {
       "key": "CCTV1",
-      "ratio": 0.02,
-      "ms": 96,
+      "ratio": 0.03,
+      "ms": 154,
       "h": 0,
       "url": "http://113.90.154.189:9901/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "CCTV2",
       "ratio": 0.01,
-      "ms": 103,
+      "ms": 145,
       "h": 0,
-      "url": "http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "url": "http://120.40.39.246:352/newlive/live/hls/2/live.m3u8"
     },
     {
       "key": "CCTV3",
-      "ratio": 0.01,
-      "ms": 113,
+      "ratio": 0.02,
+      "ms": 101,
       "h": 0,
-      "url": "http://112.123.243.37:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "url": "http://221.7.175.154:8445/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "CCTV4",
       "ratio": 0.01,
-      "ms": 63,
+      "ms": 64,
       "h": 0,
-      "url": "http://112.123.243.37:50085/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "url": "http://113.90.154.189:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "CCTV5",
-      "ratio": 0.01,
-      "ms": 56,
+      "ratio": 0.02,
+      "ms": 104,
       "h": 0,
       "url": "http://221.7.175.154:8445/tsfile/live/0113_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "CCTV5+",
       "ratio": 0.02,
-      "ms": 100,
+      "ms": 189,
       "h": 0,
-      "url": "http://118.193.115.2:9901/tsfile/live/0141_1.m3u8?key=txiptv"
+      "url": "http://219.147.245.238:25480/newlive/live/hls/6/live.m3u8"
     },
     {
       "key": "CCTV6",
-      "ratio": 0.01,
-      "ms": 90,
+      "ratio": 0.02,
+      "ms": 102,
       "h": 0,
       "url": "http://222.223.41.27:8888/hls/6/index.m3u8"
     },
     {
       "key": "CCTV7",
       "ratio": 0.02,
-      "ms": 102,
+      "ms": 99,
       "h": 0,
-      "url": "http://110.72.84.44:808/hls/5/index.m3u8"
+      "url": "http://113.90.154.189:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "CCTV8",
-      "ratio": 0.02,
-      "ms": 101,
+      "ratio": 0.01,
+      "ms": 100,
       "h": 0,
-      "url": "http://113.90.154.189:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "url": "http://120.40.39.246:352/newlive/live/hls/9/live.m3u8"
     },
     {
       "key": "CCTV9",
@@ -84,154 +84,154 @@
     {
       "key": "CCTV10",
       "ratio": 0.01,
-      "ms": 47,
+      "ms": 59,
       "h": 0,
-      "url": "http://113.90.154.189:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "url": "http://101.66.199.139:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "CCTV11",
       "ratio": 0.01,
-      "ms": 48,
+      "ms": 102,
       "h": 0,
-      "url": "http://113.90.154.189:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "url": "http://120.40.39.246:352/newlive/live/hls/12/live.m3u8"
     },
     {
       "key": "CCTV12",
       "ratio": 0.01,
-      "ms": 44,
+      "ms": 59,
       "h": 0,
-      "url": "http://118.193.115.2:9901/tsfile/live/0012_1.m3u8?key=txiptv"
+      "url": "http://101.66.199.139:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "CCTV13",
       "ratio": 0.01,
-      "ms": 41,
+      "ms": 47,
       "h": 0,
       "url": "http://113.90.154.189:9901/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "CCTV14",
       "ratio": 0.01,
-      "ms": 61,
+      "ms": 51,
       "h": 0,
       "url": "http://113.90.154.189:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "CCTV15",
       "ratio": 0.01,
-      "ms": 102,
+      "ms": 58,
       "h": 0,
-      "url": "http://58.56.162.102:4466/newlive/live/hls/16/live.m3u8"
+      "url": "http://113.90.154.189:9901/tsfile/live/0015_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "CCTV17",
-      "ratio": 0.03,
-      "ms": 140,
+      "ratio": 0.02,
+      "ms": 101,
       "h": 0,
       "url": "http://113.90.154.189:9901/tsfile/live/0017_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "安徽卫视",
-      "ratio": 0.01,
-      "ms": 52,
+      "ratio": 0.02,
+      "ms": 117,
       "h": 0,
       "url": "http://101.66.199.139:9901/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "北京卫视",
-      "ratio": 0.01,
-      "ms": 95,
+      "ratio": 0.53,
+      "ms": 5324,
       "h": 0,
       "url": "http://112.123.243.37:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "兵团卫视",
-      "ratio": 0.01,
-      "ms": 70,
+      "ratio": 0.03,
+      "ms": 155,
       "h": 0,
-      "url": "http://218.13.170.98:9901/tsfile/live/0115_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "url": "http://59.39.89.130:60901/tsfile/live/0125_9.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "重庆卫视",
-      "ratio": 0.01,
-      "ms": 51,
+      "ratio": 0.02,
+      "ms": 102,
       "h": 0,
       "url": "http://101.66.198.250:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "东方卫视",
       "ratio": 0.02,
-      "ms": 146,
+      "ms": 118,
       "h": 0,
       "url": "http://101.66.199.139:9901/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "东南卫视",
-      "ratio": 0.02,
-      "ms": 96,
+      "ratio": 0.01,
+      "ms": 60,
       "h": 0,
-      "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
+      "url": "http://101.66.195.58:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "甘肃卫视",
-      "ratio": 0.04,
-      "ms": 140,
+      "ratio": 0.03,
+      "ms": 127,
       "h": 0,
       "url": "https://live.gstv.com.cn/live/oxfhvoy.m3u8"
     },
     {
       "key": "广东卫视",
-      "ratio": 0.02,
-      "ms": 112,
+      "ratio": 0.01,
+      "ms": 53,
       "h": 0,
-      "url": "http://221.7.175.154:8445/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "url": "http://101.66.199.139:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "广西卫视",
-      "ratio": 0.01,
-      "ms": 51,
+      "ratio": 0.02,
+      "ms": 103,
       "h": 0,
-      "url": "http://110.72.84.44:808/hls/9/index.m3u8"
+      "url": "http://221.7.175.154:8445/tsfile/live/0113_2.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "贵州卫视",
       "ratio": 0.01,
       "ms": 54,
       "h": 0,
-      "url": "http://112.123.243.37:50085/tsfile/live/0130_2.m3u8?key=txiptv&playlive=0&authid=0"
+      "url": "http://101.66.199.40:9901/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "海南卫视",
       "ratio": 0.02,
-      "ms": 101,
+      "ms": 96,
       "h": 0,
       "url": "http://110.72.84.47:808/hls/1/index.m3u8"
     },
     {
       "key": "河北卫视",
-      "ratio": 0.01,
-      "ms": 101,
+      "ratio": 0.02,
+      "ms": 103,
       "h": 0,
-      "url": "http://112.123.243.37:50085/tsfile/live/0018_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "url": "http://101.66.198.121:9901/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "河南卫视",
-      "ratio": 0.02,
-      "ms": 99,
+      "ratio": 0.04,
+      "ms": 207,
       "h": 0,
       "url": "http://221.7.175.154:8445/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "黑龙江卫视",
-      "ratio": 0.02,
-      "ms": 102,
+      "ratio": 0.01,
+      "ms": 54,
       "h": 0,
       "url": "http://101.66.198.250:9901/tsfile/live/0143_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "湖北卫视",
       "ratio": 0.01,
-      "ms": 116,
+      "ms": 102,
       "h": 0,
       "url": "http://58.56.162.102:4466/newlive/live/hls/31/live.m3u8"
     },
@@ -245,86 +245,86 @@
     {
       "key": "吉林卫视",
       "ratio": 0.02,
-      "ms": 96,
+      "ms": 114,
       "h": 0,
       "url": "http://221.7.175.154:8445/tsfile/live/1014_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "江苏卫视",
       "ratio": 0.02,
-      "ms": 104,
+      "ms": 103,
       "h": 0,
       "url": "http://221.7.175.154:8445/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "江西卫视",
-      "ratio": 0.02,
-      "ms": 102,
+      "ratio": 0.01,
+      "ms": 53,
       "h": 0,
       "url": "http://101.66.199.139:9901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "辽宁卫视",
-      "ratio": 0.02,
-      "ms": 104,
+      "ratio": 0.04,
+      "ms": 192,
       "h": 0,
-      "url": "http://221.7.175.154:8445/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "url": "http://111.59.24.227:8181/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "内蒙古卫视",
       "ratio": 0.02,
-      "ms": 103,
+      "ms": 104,
       "h": 0,
       "url": "http://222.71.55.147:85/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "宁夏卫视",
       "ratio": 0.01,
-      "ms": 45,
+      "ms": 51,
       "h": 0,
       "url": "http://222.71.55.147:85/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "青海卫视",
-      "ratio": 0.01,
-      "ms": 119,
+      "ratio": 0.02,
+      "ms": 154,
       "h": 0,
       "url": "http://60.13.52.236:65500/newlive/live/hls/44/live.m3u8"
     },
     {
       "key": "山东卫视",
       "ratio": 0.03,
-      "ms": 204,
+      "ms": 157,
       "h": 0,
-      "url": "http://101.66.198.250:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "url": "http://101.66.195.58:9901/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "山西卫视",
       "ratio": 0.01,
-      "ms": 106,
+      "ms": 103,
       "h": 0,
-      "url": "http://112.123.243.37:50085/tsfile/live/0120_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "url": "http://58.56.162.102:4466/newlive/live/hls/32/live.m3u8"
     },
     {
       "key": "陕西卫视",
       "ratio": 0.01,
-      "ms": 102,
+      "ms": 105,
       "h": 0,
       "url": "http://58.56.162.102:4466/newlive/live/hls/29/live.m3u8"
     },
     {
       "key": "深圳卫视",
       "ratio": 0.02,
-      "ms": 103,
+      "ms": 114,
       "h": 0,
-      "url": "http://119.39.9.8:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0"
+      "url": "http://124.228.160.3:9901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "四川卫视",
       "ratio": 0.02,
-      "ms": 93,
+      "ms": 102,
       "h": 0,
-      "url": "http://221.7.175.154:8445/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "url": "http://101.66.198.250:9901/tsfile/live/0123_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "天津卫视",
@@ -336,35 +336,35 @@
     {
       "key": "西藏卫视",
       "ratio": 0.01,
-      "ms": 41,
+      "ms": 56,
       "h": 0,
       "url": "http://222.71.55.147:9901/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "新疆卫视",
       "ratio": 0.01,
-      "ms": 56,
+      "ms": 67,
       "h": 0,
       "url": "http://120.198.86.186:9901/tsfile/live/1090_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "延边卫视",
-      "ratio": 0.02,
-      "ms": 205,
+      "ratio": 0,
+      "ms": 46,
       "h": 0,
-      "url": "https://srs.iyb983.cn/video/CYS/index.m3u8"
+      "url": "https://srs.iyb983.cn:443/video/CYS/index.m3u8"
     },
     {
       "key": "云南卫视",
       "ratio": 0.04,
-      "ms": 203,
+      "ms": 205,
       "h": 0,
       "url": "http://121.19.134.70:808/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "浙江卫视",
       "ratio": 0.01,
-      "ms": 109,
+      "ms": 103,
       "h": 0,
       "url": "http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8"
     }
