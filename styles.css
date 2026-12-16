@@ -338,6 +338,9 @@ main { padding: 14px 14px 0; }
 }
 .chip.strong { color: var(--gold); border-color: color-mix(in srgb, var(--gold) 38%, transparent); }
 .chip.live { color: var(--cyan); border-color: color-mix(in srgb, var(--cyan) 42%, transparent); }
+.chip.warn { color: #f59e0b; border-color: rgba(245, 158, 11, 0.45); background: rgba(245, 158, 11, 0.12); }
+html[data-theme='light'] .chip.warn { color: #b45309; border-color: rgba(180, 83, 9, 0.35); }
+.hero-note { margin: 10px 0 0; font-size: 11px; line-height: 1.5; color: var(--muted); text-align: center; }
 
 /* ---------------- 日期分组 ---------------- */
 
