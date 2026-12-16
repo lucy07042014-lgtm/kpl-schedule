@@ -1084,3 +1084,58 @@ body.lock { overflow: hidden; }
 .score-chip i { font-style: normal; opacity: 0.5; margin: 0 2px; }
 .score-chip.live { color: var(--cyan); background: color-mix(in srgb, var(--cyan) 14%, transparent); }
 .match { cursor: pointer; }
+
+/* ---------------- 战队名单 ---------------- */
+
+.squad-list { display: flex; flex-direction: column; gap: 8px; }
+.squad-card {
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+}
+.squad-card[open] { border-color: color-mix(in srgb, var(--gold) 38%, transparent); }
+.squad-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 13px;
+  cursor: pointer;
+  list-style: none;
+  -webkit-tap-highlight-color: transparent;
+}
+.squad-head::-webkit-details-marker { display: none; }
+.squad-head .avatar-sm { width: 34px; height: 34px; border-radius: 11px; font-size: 11px; flex: 0 0 auto; }
+.squad-title { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.squad-title b { font-size: 13.5px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.squad-title span { font-size: 11px; color: var(--muted); }
+.squad-chevron { color: var(--muted); font-size: 11px; transition: transform 0.2s ease; }
+.squad-card[open] .squad-chevron { transform: rotate(180deg); }
+.squad-body { padding: 2px 13px 12px; border-top: 1px solid var(--line); }
+.squad-sec { margin-top: 10px; }
+.squad-sec h4 {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin: 0 0 4px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  color: var(--gold);
+}
+.squad-sec h4 small { font-size: 10px; font-weight: 500; letter-spacing: 0; color: var(--muted); }
+.squad-line {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 8px;
+  padding: 5px 0;
+  border-top: 1px solid var(--line);
+}
+.squad-role { font-size: 11px; color: var(--muted); padding-top: 1px; }
+.squad-names { display: flex; flex-wrap: wrap; gap: 3px 10px; }
+.squad-p { white-space: nowrap; font-size: 12.5px; }
+.squad-p b { font-weight: 600; color: var(--text); }
+.squad-p i { margin-left: 3px; font-style: normal; font-size: 10.5px; color: var(--muted); }
+.squad-note { margin: 10px 0 0; font-size: 10.5px; line-height: 1.5; color: var(--muted); }
+.squad-foot { margin: 14px 4px 0; font-size: 10.5px; line-height: 1.6; color: var(--muted); }
