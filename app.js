@@ -5,7 +5,7 @@
   var L = window.KPLLib;
   var BASE = window.KPL_DATA || { season: 'KPL', stages: [], events: [] };
   var API = 'https://prod.comp.smoba.qq.com/leaguesite';
-  var BUILD = '2026-11-26 16:43';   // 出问题时先看这个，能确定手机上跑的是哪一版
+  var BUILD = '2026-12-16 13:20';   // 出问题时先看这个，能确定手机上跑的是哪一版
 
   var LS = { cache: 'kpl.cache.v2', follow: 'kpl.follow.v2', theme: 'kpl.theme.v2', hideEnded: 'kpl.hideEnded.v2' };
 
@@ -181,6 +181,7 @@
 
     var stageMeta = '<span class="chip strong">' + esc(ev.stage) + '</span>' +
       '<span class="chip">' + esc(ev.bo) + '</span>' +
+      (ev.source === 'manual' ? '<span class="chip warn">暂定</span>' : '') +
       (function () {
         var d = detailFor(ev);
         if (!d) return isLive ? '<span class="chip live">LIVE</span>' : '';
@@ -207,6 +208,7 @@
         '<button class="btn btn-primary" data-act="ics-one" data-id="' + esc(ev.id) + '">' + ICON.cal + '加入我的日历</button>' +
         '<button class="btn btn-ghost" data-act="tab" data-tab="all">全部赛程</button>' +
       '</div>' +
+      (ev.source === 'manual' ? '<p class="hero-note">网传首轮赛程（非官方），实际安排以官方公布为准。</p>' : '') +
     '</section>';
   }
 
@@ -276,6 +278,7 @@
         teamLine(ev.home) + teamLine(ev.away) +
         '<div class="match-sub">' +
           '<span class="chip">' + esc(ev.stage) + '</span>' +
+          (ev.source === 'manual' ? '<span class="chip warn">暂定</span>' : '') +
           (live ? '<span class="status-dot live"><i></i>进行中</span>' : '') +
           (stale ? '<span class="status-dot wait">待更新</span>' : '') +
           (state.syncing[key] ? '<span class="status-dot wait">同步中</span>' : '') +
@@ -676,7 +679,7 @@
 
     var head = '<div class="detail-top">' +
       '<button class="icon-btn" data-act="detail-back" aria-label="返回">' + ICON.back + '</button>' +
-      '<div class="detail-title"><b>' + esc(ev.stage) + ' · ' + esc(ev.bo) + '</b>' +
+      '<div class="detail-title"><b>' + esc(ev.stage) + (ev.source === 'manual' ? '（暂定）' : '') + ' · ' + esc(ev.bo) + '</b>' +
         '<span>' + esc(L.dateLabel(ev.date) + ' ' + L.weekdayCN(ev.date) + ' ' + ev.start) + '</span></div>' +
       '<button class="icon-btn' + (state.detailBusy ? ' spinning' : '') + '" data-act="detail-refresh" aria-label="刷新战报">' + ICON.refresh + '</button>' +
     '</div>';
