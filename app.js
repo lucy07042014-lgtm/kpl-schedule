@@ -5,7 +5,7 @@
   var L = window.KPLLib;
   var BASE = window.KPL_DATA || { season: 'KPL', stages: [], events: [] };
   var API = 'https://prod.comp.smoba.qq.com/leaguesite';
-  var BUILD = '2026-12-16 13:20';   // 出问题时先看这个，能确定手机上跑的是哪一版
+  var BUILD = '2026-12-16 14:43';   // 出问题时先看这个，能确定手机上跑的是哪一版
 
   var LS = { cache: 'kpl.cache.v2', follow: 'kpl.follow.v2', theme: 'kpl.theme.v2', hideEnded: 'kpl.hideEnded.v2' };
 
@@ -41,6 +41,7 @@
     details: (window.KPL_DETAILS && window.KPL_DETAILS.matches) || {},
     detailsUpdatedAt: (window.KPL_DETAILS && window.KPL_DETAILS.updatedAt) || '',
     lineups: (window.KPL_LINEUPS && window.KPL_LINEUPS.matches) || {},
+    teamsData: window.KPL_TEAMS || { season: '', teams: [] },
     route: 'list',
     detailKey: null,
     gameIdx: 0,
@@ -318,6 +319,7 @@
   function viewHTML(evs) {
     if (state.tab === 'mine') return mineHTML(evs);
     if (state.tab === 'all') return allHTML(evs);
+    if (state.tab === 'teams') return teamsHTML();
     return todayHTML(evs);
   }
 
@@ -460,6 +462,76 @@
       '<span class="spacer"></span>' +
       '<button class="switch" data-act="toggle-ended" aria-pressed="' + state.hideEnded + '">隐藏已结束</button></div>' +
       list;
+  }
+
+  /* ----------------------------- 战队名单 ----------------------------- */
+
+  var STAFF_ORDER = ['主教练', '副教练', '助理教练', '助教', '二队教练', '赛训负责', '赛训总监',
+    '赛训经理', '战队经理', '经理', '总经理', '项目总监', '分析师', '数据分析师', '理疗师', '运营', '领队'];
+
+  function staffRank(role) {
+    var i = STAFF_ORDER.indexOf(role);
+    return i < 0 ? STAFF_ORDER.length : i;
+  }
+
+  function groupItems(items, roleOf) {
+    var out = [], idx = Object.create(null);
+    (items || []).forEach(function (it) {
+      var role = roleOf(it) || '';
+      if (!(role in idx)) {
+        idx[role] = out.length;
+        out.push({ role: role, items: [] });
+      }
+      out[idx[role]].items.push(it);
+    });
+    return out;
+  }
+
+  function squadNames(items) {
+    return items.map(function (x) {
+      return '<span class="squad-p"><b>' + esc(x.name) + '</b>' +
+        (x.real ? '<i>' + esc(x.real) + '</i>' : '') + '</span>';
+    }).join('');
+  }
+
+  function squadHTML(t) {
+    var players = t.players || [];
+    var staff = t.staff || [];
+    var pGroups = groupItems(players, function (p) { return p.role || '选手'; });
+    var sGroups = groupItems(staff, function (s) { return s.role || '赛训'; });
+    sGroups.sort(function (a, b) { return staffRank(a.role) - staffRank(b.role); });
+    var roleless = pGroups.length === 1 && pGroups[0].role === '选手';
+    var stats = '选手 ' + players.length + (staff.length ? ' · 赛训 ' + staff.length : '');
+    function rows(groups) {
+      return groups.map(function (g) {
+        return '<div class="squad-line"><span class="squad-role">' + esc(g.role) + '</span>' +
+          '<span class="squad-names">' + squadNames(g.items) + '</span></div>';
+      }).join('');
+    }
+    return '<details class="squad-card">' +
+      '<summary class="squad-head">' +
+        '<span class="avatar avatar-sm" style="' + avatarStyle(t.name, 11) + '">' + esc(L.abbr(t.name)) + '</span>' +
+        '<span class="squad-title"><b>' + esc(t.name) + '</b><span>' + stats + '</span></span>' +
+        '<span class="squad-chevron">▾</span>' +
+      '</summary>' +
+      '<div class="squad-body">' +
+        '<div class="squad-sec"><h4>选手组' + (roleless ? ' <small>官方名单未标分路</small>' : '') + '</h4>' +
+          rows(pGroups) + '</div>' +
+        (staff.length ? '<div class="squad-sec"><h4>赛训组</h4>' + rows(sGroups) + '</div>' : '') +
+        (t.note ? '<p class="squad-note">' + esc(t.note) + '</p>' : '') +
+      '</div>' +
+    '</details>';
+  }
+
+  function teamsHTML() {
+    var data = state.teamsData || {};
+    var teams = data.teams || [];
+    var head = '<div class="section-head"><h2>战队名单</h2>' +
+      '<span class="hint">' + teams.length + ' 支战队 · ' + esc(data.season || '') + '</span></div>';
+    if (!teams.length) return head + emptyHTML('还没有战队名单', '名单更新后会显示在这里。');
+    return head +
+      '<div class="squad-list">' + teams.map(squadHTML).join('') + '</div>' +
+      (data.note ? '<p class="squad-foot">' + esc(data.note) + '</p>' : '');
   }
 
   /* ----------------------------- 战报详情 ----------------------------- */
