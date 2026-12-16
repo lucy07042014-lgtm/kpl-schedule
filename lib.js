@@ -150,12 +150,21 @@
     '济南RW侠': '#f43f5e',
     '南通Hero久竞': '#eab308',
     '重庆狼队': '#16a34a',
-    '佛山DRG': '#a855f7'
+    '佛山DRG': '#a855f7',
+    '佛山DRGTCG': '#a855f7',
+    '佛山DRG.TCG': '#a855f7',
+    '武汉eStarPro': '#f97316',
+    '上海RNG.M': '#facc15',
+    '上海RNGM': '#facc15',
+    '常山UUG': '#0ea5e9',
+    '桐乡情久': '#ec4899',
+    '西安WE': '#dc2626'
   };
 
   function abbr(name) {
     if (!name) return '?';
     if (name === '待定') return '?';
+    if (name === '武汉eStarPro') return 'eStar';
     var m = name.match(/[A-Za-z][A-Za-z0-9]*/);
     if (m) return m[0].toUpperCase();
     // 纯中文队名（如“重庆狼队”）：取末尾两字更有辨识度
