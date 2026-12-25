@@ -1,12 +1,13 @@
 /* 自动生成，请勿手改 —— 运行 `python tools/update.py` 更新 */
 window.KPL_DATA = {
   "season": "2027 KPL 春季赛",
-  "updatedAt": "2026-12-24T12:30:14+08:00",
-  "source": "官方赛事数据平台（暂无进行中或待开赛联赛） + 社区 ics（api） + 手工补充 45 场",
+  "updatedAt": "2026-12-25T12:31:35+08:00",
+  "source": "官方赛事数据平台 · 2027年KPL春季赛 + 社区 ics（jsdelivr）",
   "events": [
     {
-      "id": "2026-12-30T1400-manual",
-      "uid": "manual-2026-12-30-西安WE-深圳DYG",
+      "id": "2026-12-30T1400-api",
+      "uid": "kpl-2026123001",
+      "matchId": "2026123001",
       "date": "2026-12-30",
       "weekday": 3,
       "start": "14:00",
@@ -18,11 +19,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2026-12-30T1700-manual",
-      "uid": "manual-2026-12-30-成都AG超玩会-长沙TES.A",
+      "id": "2026-12-30T1700-api",
+      "uid": "kpl-2026123002",
+      "matchId": "2026123002",
       "date": "2026-12-30",
       "weekday": 3,
       "start": "17:00",
@@ -34,11 +36,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2026-12-30T2000-manual",
-      "uid": "manual-2026-12-30-重庆狼队-北京WB",
+      "id": "2026-12-30T2000-api",
+      "uid": "kpl-2026123003",
+      "matchId": "2026123003",
       "date": "2026-12-30",
       "weekday": 3,
       "start": "20:00",
@@ -50,11 +53,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2026-12-31T1400-manual",
-      "uid": "manual-2026-12-31-上海EDG.M-常山UUG",
+      "id": "2026-12-31T1400-api",
+      "uid": "kpl-2026123101",
+      "matchId": "2026123101",
       "date": "2026-12-31",
       "weekday": 4,
       "start": "14:00",
@@ -66,11 +70,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2026-12-31T1700-manual",
-      "uid": "manual-2026-12-31-桐乡情久-佛山DRG",
+      "id": "2026-12-31T1700-api",
+      "uid": "kpl-2026123102",
+      "matchId": "2026123102",
       "date": "2026-12-31",
       "weekday": 4,
       "start": "17:00",
@@ -78,15 +83,16 @@ window.KPL_DATA = {
       "startAt": "2026-12-31T17:00:00+08:00",
       "endAt": "2026-12-31T19:00:00+08:00",
       "home": "桐乡情久",
-      "away": "佛山DRG",
+      "away": "佛山DRG.TCG",
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2026-12-31T2000-manual",
-      "uid": "manual-2026-12-31-北京JDG-武汉eStarPro",
+      "id": "2026-12-31T2000-api",
+      "uid": "kpl-2026123103",
+      "matchId": "2026123103",
       "date": "2026-12-31",
       "weekday": 4,
       "start": "20:00",
@@ -98,11 +104,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-01T1400-manual",
-      "uid": "manual-2027-01-01-南通Hero久竞-西安WE",
+      "id": "2027-01-01T1400-api",
+      "uid": "kpl-2027010101",
+      "matchId": "2027010101",
       "date": "2027-01-01",
       "weekday": 5,
       "start": "14:00",
@@ -114,11 +121,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-01T1700-manual",
-      "uid": "manual-2027-01-01-KSG-深圳DYG",
+      "id": "2027-01-01T1700-api",
+      "uid": "kpl-2027010102",
+      "matchId": "2027010102",
       "date": "2027-01-01",
       "weekday": 5,
       "start": "17:00",
@@ -130,11 +138,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-01T2000-manual",
-      "uid": "manual-2027-01-01-广州TTG-上海RNG.M",
+      "id": "2027-01-01T2000-api",
+      "uid": "kpl-2027010103",
+      "matchId": "2027010103",
       "date": "2027-01-01",
       "weekday": 5,
       "start": "20:00",
@@ -146,11 +155,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-02T1400-manual",
-      "uid": "manual-2027-01-02-济南RW侠-上海EDG.M",
+      "id": "2027-01-02T1400-api",
+      "uid": "kpl-2027010201",
+      "matchId": "2027010201",
       "date": "2027-01-02",
       "weekday": 6,
       "start": "14:00",
@@ -162,11 +172,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-02T1700-manual",
-      "uid": "manual-2027-01-02-杭州LGD.NBW-北京WB",
+      "id": "2027-01-02T1700-api",
+      "uid": "kpl-2027010202",
+      "matchId": "2027010202",
       "date": "2027-01-02",
       "weekday": 6,
       "start": "17:00",
@@ -178,11 +189,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-02T2000-manual",
-      "uid": "manual-2027-01-02-北京JDG-成都AG超玩会",
+      "id": "2027-01-02T2000-api",
+      "uid": "kpl-2027010203",
+      "matchId": "2027010203",
       "date": "2027-01-02",
       "weekday": 6,
       "start": "20:00",
@@ -194,11 +206,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-03T1400-manual",
-      "uid": "manual-2027-01-03-南通Hero久竞-KSG",
+      "id": "2027-01-03T1400-api",
+      "uid": "kpl-2027010301",
+      "matchId": "2027010301",
       "date": "2027-01-03",
       "weekday": 7,
       "start": "14:00",
@@ -210,11 +223,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-03T1700-manual",
-      "uid": "manual-2027-01-03-广州TTG-武汉eStarPro",
+      "id": "2027-01-03T1700-api",
+      "uid": "kpl-2027010302",
+      "matchId": "2027010302",
       "date": "2027-01-03",
       "weekday": 7,
       "start": "17:00",
@@ -226,11 +240,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-03T2000-manual",
-      "uid": "manual-2027-01-03-重庆狼队-常山UUG",
+      "id": "2027-01-03T2000-api",
+      "uid": "kpl-2027010303",
+      "matchId": "2027010303",
       "date": "2027-01-03",
       "weekday": 7,
       "start": "20:00",
@@ -242,11 +257,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-06T1400-manual",
-      "uid": "manual-2027-01-06-杭州LGD.NBW-济南RW侠",
+      "id": "2027-01-06T1400-api",
+      "uid": "kpl-2027010601",
+      "matchId": "2027010601",
       "date": "2027-01-06",
       "weekday": 3,
       "start": "14:00",
@@ -258,11 +274,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-06T1700-manual",
-      "uid": "manual-2027-01-06-上海RNG.M-武汉eStarPro",
+      "id": "2027-01-06T1700-api",
+      "uid": "kpl-2027010602",
+      "matchId": "2027010602",
       "date": "2027-01-06",
       "weekday": 3,
       "start": "17:00",
@@ -274,11 +291,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-06T2000-manual",
-      "uid": "manual-2027-01-06-KSG-佛山DRG",
+      "id": "2027-01-06T2000-api",
+      "uid": "kpl-2027010603",
+      "matchId": "2027010603",
       "date": "2027-01-06",
       "weekday": 3,
       "start": "20:00",
@@ -286,15 +304,16 @@ window.KPL_DATA = {
       "startAt": "2027-01-06T20:00:00+08:00",
       "endAt": "2027-01-06T22:00:00+08:00",
       "home": "KSG",
-      "away": "佛山DRG",
+      "away": "佛山DRG.TCG",
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-07T1400-manual",
-      "uid": "manual-2027-01-07-北京WB-常山UUG",
+      "id": "2027-01-07T1400-api",
+      "uid": "kpl-2027010701",
+      "matchId": "2027010701",
       "date": "2027-01-07",
       "weekday": 4,
       "start": "14:00",
@@ -306,11 +325,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-07T1700-manual",
-      "uid": "manual-2027-01-07-深圳DYG-桐乡情久",
+      "id": "2027-01-07T1700-api",
+      "uid": "kpl-2027010702",
+      "matchId": "2027010702",
       "date": "2027-01-07",
       "weekday": 4,
       "start": "17:00",
@@ -322,11 +342,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-07T2000-manual",
-      "uid": "manual-2027-01-07-北京JDG-长沙TES.A",
+      "id": "2027-01-07T2000-api",
+      "uid": "kpl-2027010703",
+      "matchId": "2027010703",
       "date": "2027-01-07",
       "weekday": 4,
       "start": "20:00",
@@ -338,11 +359,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-08T1400-manual",
-      "uid": "manual-2027-01-08-南通Hero久竞-佛山DRG",
+      "id": "2027-01-08T1400-api",
+      "uid": "kpl-2027010801",
+      "matchId": "2027010801",
       "date": "2027-01-08",
       "weekday": 5,
       "start": "14:00",
@@ -350,15 +372,16 @@ window.KPL_DATA = {
       "startAt": "2027-01-08T14:00:00+08:00",
       "endAt": "2027-01-08T16:00:00+08:00",
       "home": "南通Hero久竞",
-      "away": "佛山DRG",
+      "away": "佛山DRG.TCG",
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-08T1700-manual",
-      "uid": "manual-2027-01-08-KSG-西安WE",
+      "id": "2027-01-08T1700-api",
+      "uid": "kpl-2027010802",
+      "matchId": "2027010802",
       "date": "2027-01-08",
       "weekday": 5,
       "start": "17:00",
@@ -370,11 +393,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-08T2000-manual",
-      "uid": "manual-2027-01-08-重庆狼队-上海EDG.M",
+      "id": "2027-01-08T2000-api",
+      "uid": "kpl-2027010803",
+      "matchId": "2027010803",
       "date": "2027-01-08",
       "weekday": 5,
       "start": "20:00",
@@ -386,11 +410,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-09T1400-manual",
-      "uid": "manual-2027-01-09-北京WB-济南RW侠",
+      "id": "2027-01-09T1400-api",
+      "uid": "kpl-2027010901",
+      "matchId": "2027010901",
       "date": "2027-01-09",
       "weekday": 6,
       "start": "14:00",
@@ -402,11 +427,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-09T1700-manual",
-      "uid": "manual-2027-01-09-北京JDG-上海RNG.M",
+      "id": "2027-01-09T1700-api",
+      "uid": "kpl-2027010902",
+      "matchId": "2027010902",
       "date": "2027-01-09",
       "weekday": 6,
       "start": "17:00",
@@ -418,11 +444,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-09T2000-manual",
-      "uid": "manual-2027-01-09-成都AG超玩会-广州TTG",
+      "id": "2027-01-09T2000-api",
+      "uid": "kpl-2027010903",
+      "matchId": "2027010903",
       "date": "2027-01-09",
       "weekday": 6,
       "start": "20:00",
@@ -434,11 +461,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-10T1400-manual",
-      "uid": "manual-2027-01-10-武汉eStarPro-长沙TES.A",
+      "id": "2027-01-10T1400-api",
+      "uid": "kpl-2027011001",
+      "matchId": "2027011001",
       "date": "2027-01-10",
       "weekday": 7,
       "start": "14:00",
@@ -450,11 +478,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-10T1700-manual",
-      "uid": "manual-2027-01-10-桐乡情久-西安WE",
+      "id": "2027-01-10T1700-api",
+      "uid": "kpl-2027011002",
+      "matchId": "2027011002",
       "date": "2027-01-10",
       "weekday": 7,
       "start": "17:00",
@@ -466,11 +495,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-10T2000-manual",
-      "uid": "manual-2027-01-10-重庆狼队-杭州LGD.NBW",
+      "id": "2027-01-10T2000-api",
+      "uid": "kpl-2027011003",
+      "matchId": "2027011003",
       "date": "2027-01-10",
       "weekday": 7,
       "start": "20:00",
@@ -482,11 +512,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-13T1400-manual",
-      "uid": "manual-2027-01-13-杭州LGD.NBW-上海EDG.M",
+      "id": "2027-01-13T1400-api",
+      "uid": "kpl-2027011301",
+      "matchId": "2027011301",
       "date": "2027-01-13",
       "weekday": 3,
       "start": "14:00",
@@ -498,11 +529,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-13T1700-manual",
-      "uid": "manual-2027-01-13-济南RW侠-常山UUG",
+      "id": "2027-01-13T1700-api",
+      "uid": "kpl-2027011302",
+      "matchId": "2027011302",
       "date": "2027-01-13",
       "weekday": 3,
       "start": "17:00",
@@ -514,11 +546,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-13T2000-manual",
-      "uid": "manual-2027-01-13-桐乡情久-KSG",
+      "id": "2027-01-13T2000-api",
+      "uid": "kpl-2027011303",
+      "matchId": "2027011303",
       "date": "2027-01-13",
       "weekday": 3,
       "start": "20:00",
@@ -530,11 +563,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-14T1400-manual",
-      "uid": "manual-2027-01-14-长沙TES.A-上海RNG.M",
+      "id": "2027-01-14T1400-api",
+      "uid": "kpl-2027011401",
+      "matchId": "2027011401",
       "date": "2027-01-14",
       "weekday": 4,
       "start": "14:00",
@@ -546,11 +580,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-14T1700-manual",
-      "uid": "manual-2027-01-14-深圳DYG-佛山DRG",
+      "id": "2027-01-14T1700-api",
+      "uid": "kpl-2027011402",
+      "matchId": "2027011402",
       "date": "2027-01-14",
       "weekday": 4,
       "start": "17:00",
@@ -558,15 +593,16 @@ window.KPL_DATA = {
       "startAt": "2027-01-14T17:00:00+08:00",
       "endAt": "2027-01-14T19:00:00+08:00",
       "home": "深圳DYG",
-      "away": "佛山DRG",
+      "away": "佛山DRG.TCG",
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-14T2000-manual",
-      "uid": "manual-2027-01-14-北京JDG-广州TTG",
+      "id": "2027-01-14T2000-api",
+      "uid": "kpl-2027011403",
+      "matchId": "2027011403",
       "date": "2027-01-14",
       "weekday": 4,
       "start": "20:00",
@@ -578,11 +614,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-15T1400-manual",
-      "uid": "manual-2027-01-15-杭州LGD.NBW-常山UUG",
+      "id": "2027-01-15T1400-api",
+      "uid": "kpl-2027011501",
+      "matchId": "2027011501",
       "date": "2027-01-15",
       "weekday": 5,
       "start": "14:00",
@@ -594,11 +631,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-15T1700-manual",
-      "uid": "manual-2027-01-15-南通Hero久竞-桐乡情久",
+      "id": "2027-01-15T1700-api",
+      "uid": "kpl-2027011502",
+      "matchId": "2027011502",
       "date": "2027-01-15",
       "weekday": 5,
       "start": "17:00",
@@ -610,11 +648,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-15T2000-manual",
-      "uid": "manual-2027-01-15-成都AG超玩会-武汉eStarPro",
+      "id": "2027-01-15T2000-api",
+      "uid": "kpl-2027011503",
+      "matchId": "2027011503",
       "date": "2027-01-15",
       "weekday": 5,
       "start": "20:00",
@@ -626,27 +665,29 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-16T1400-manual",
-      "uid": "manual-2027-01-16-佛山DRG-西安WE",
+      "id": "2027-01-16T1400-api",
+      "uid": "kpl-2027011601",
+      "matchId": "2027011601",
       "date": "2027-01-16",
       "weekday": 6,
       "start": "14:00",
       "end": "16:00",
       "startAt": "2027-01-16T14:00:00+08:00",
       "endAt": "2027-01-16T16:00:00+08:00",
-      "home": "佛山DRG",
+      "home": "佛山DRG.TCG",
       "away": "西安WE",
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-16T1700-manual",
-      "uid": "manual-2027-01-16-北京WB-上海EDG.M",
+      "id": "2027-01-16T1700-api",
+      "uid": "kpl-2027011602",
+      "matchId": "2027011602",
       "date": "2027-01-16",
       "weekday": 6,
       "start": "17:00",
@@ -658,11 +699,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-16T2000-manual",
-      "uid": "manual-2027-01-16-重庆狼队-济南RW侠",
+      "id": "2027-01-16T2000-api",
+      "uid": "kpl-2027011603",
+      "matchId": "2027011603",
       "date": "2027-01-16",
       "weekday": 6,
       "start": "20:00",
@@ -674,11 +716,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-17T1400-manual",
-      "uid": "manual-2027-01-17-南通Hero久竞-深圳DYG",
+      "id": "2027-01-17T1400-api",
+      "uid": "kpl-2027011701",
+      "matchId": "2027011701",
       "date": "2027-01-17",
       "weekday": 7,
       "start": "14:00",
@@ -690,11 +733,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-17T1700-manual",
-      "uid": "manual-2027-01-17-广州TTG-长沙TES.A",
+      "id": "2027-01-17T1700-api",
+      "uid": "kpl-2027011702",
+      "matchId": "2027011702",
       "date": "2027-01-17",
       "weekday": 7,
       "start": "17:00",
@@ -706,11 +750,12 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     },
     {
-      "id": "2027-01-17T2000-manual",
-      "uid": "manual-2027-01-17-成都AG超玩会-上海RNG.M",
+      "id": "2027-01-17T2000-api",
+      "uid": "kpl-2027011703",
+      "matchId": "2027011703",
       "date": "2027-01-17",
       "weekday": 7,
       "start": "20:00",
@@ -722,7 +767,7 @@ window.KPL_DATA = {
       "stage": "常规赛第一轮",
       "bo": "BO5",
       "tbd": false,
-      "source": "manual"
+      "source": "official"
     }
   ]
 };
