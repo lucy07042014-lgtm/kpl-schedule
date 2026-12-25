@@ -1,5 +1,5 @@
 {
-  "time": "2026-12-25T04:36:46.330Z",
+  "time": "2026-12-25T12:38:02.342Z",
   "sources": {
     "bestfan-cctv": 130,
     "bestfan-prov": 247,
@@ -8,293 +8,300 @@
   "raw": 500,
   "afterFilter": 362,
   "probed": 362,
-  "passed": 281,
+  "passed": 250,
   "final": 53,
   "channels": [
     {
       "key": "CCTV1",
       "ratio": 0.01,
-      "ms": 73,
+      "ms": 53,
       "h": 0,
       "url": "http://8.138.7.223/so/tool/live/20261201111516_00001.m3u8"
     },
     {
       "key": "CCTV2",
-      "ratio": 0.01,
-      "ms": 57,
+      "ratio": 0,
+      "ms": 32,
       "h": 0,
-      "url": "http://8.138.7.223/so/tool/live/20261201111516_00002.m3u8"
+      "url": "http://45.192.97.170:8880/play/265868.m3u8"
     },
     {
       "key": "CCTV3",
       "ratio": 0,
-      "ms": 21,
+      "ms": 15,
       "h": 0,
-      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8"
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-3-HQ/G_CCTV-3-HQ.m3u8"
     },
     {
       "key": "CCTV4",
-      "ratio": 0,
-      "ms": 23,
+      "ratio": 0.01,
+      "ms": 55,
       "h": 0,
       "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-4-HQ/G_CCTV-4-HQ.m3u8"
     },
     {
       "key": "CCTV5",
-      "ratio": 0.01,
-      "ms": 101,
+      "ratio": 0.02,
+      "ms": 150,
       "h": 0,
       "url": "http://221.226.51.220:50081/newlive/live/hls/6/live.m3u8"
     },
     {
       "key": "CCTV5+",
       "ratio": 0,
-      "ms": 19,
+      "ms": 34,
       "h": 0,
-      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-5PLUS/G_CCTV-5PLUS.m3u8"
+      "url": "http://8.138.7.223/so/tool/live/20261201111447_00004.m3u8"
     },
     {
       "key": "CCTV6",
       "ratio": 0,
-      "ms": 20,
+      "ms": 22,
       "h": 0,
-      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-6-HQ/G_CCTV-6-HQ.m3u8"
+      "url": "http://45.192.97.170:8880/play/265872.m3u8"
     },
     {
       "key": "CCTV7",
-      "ratio": 0,
-      "ms": 39,
+      "ratio": 0.01,
+      "ms": 80,
       "h": 0,
       "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-7-HQ/G_CCTV-7-HQ.m3u8"
     },
     {
       "key": "CCTV8",
       "ratio": 0.01,
-      "ms": 71,
+      "ms": 66,
       "h": 0,
       "url": "http://8.138.7.223/so/tool/live/20261201111447_00007.m3u8"
     },
     {
-      "key": "CCTV10",
-      "ratio": 0.01,
-      "ms": 101,
+      "key": "CCTV9",
+      "ratio": 0.04,
+      "ms": 563,
       "h": 0,
-      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8"
+      "url": "http://173.208.234.146/live/cctv9.m3u8"
+    },
+    {
+      "key": "CCTV10",
+      "ratio": 0,
+      "ms": 17,
+      "h": 0,
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-10-HQ/G_CCTV-10-HQ.m3u8"
     },
     {
       "key": "CCTV11",
-      "ratio": 0.01,
-      "ms": 102,
+      "ratio": 0,
+      "ms": 27,
       "h": 0,
       "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-11-HQ/G_CCTV-11-HQ.m3u8"
     },
     {
       "key": "CCTV12",
       "ratio": 0.01,
-      "ms": 64,
+      "ms": 63,
       "h": 0,
       "url": "http://8.138.7.223/so/tool/live/20261201111447_00011.m3u8"
     },
     {
       "key": "CCTV13",
       "ratio": 0,
-      "ms": 22,
+      "ms": 24,
       "h": 0,
-      "url": "http://45.192.97.170:8880/play/265879.m3u8"
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8"
     },
     {
       "key": "CCTV14",
-      "ratio": 0.02,
-      "ms": 102,
+      "ratio": 0.08,
+      "ms": 409,
       "h": 0,
       "url": "http://124.228.160.201:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "CCTV15",
       "ratio": 0,
-      "ms": 16,
+      "ms": 29,
       "h": 0,
       "url": "http://45.192.97.170:8880/play/265881.m3u8"
     },
     {
       "key": "CCTV16",
       "ratio": 0.03,
-      "ms": 309,
+      "ms": 307,
       "h": 0,
       "url": "http://219.147.245.238:25480/newlive/live/hls/17/live.m3u8"
     },
     {
       "key": "CCTV17",
       "ratio": 0,
-      "ms": 15,
+      "ms": 20,
       "h": 0,
-      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8"
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-17-HQ/G_CCTV-17-HQ.m3u8"
     },
     {
       "key": "安徽卫视",
       "ratio": 0,
-      "ms": 18,
+      "ms": 27,
       "h": 0,
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_ANHUI-HQ/G_ANHUI-HQ.m3u8"
     },
     {
       "key": "北京卫视",
       "ratio": 0,
-      "ms": 21,
+      "ms": 29,
       "h": 0,
-      "url": "http://45.192.97.170:8880/play/265884.m3u8"
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJING-HQ/G_BEIJING-HQ.m3u8"
     },
     {
       "key": "兵团卫视",
-      "ratio": 0.05,
-      "ms": 517,
+      "ratio": 0.01,
+      "ms": 68,
       "h": 0,
-      "url": "http://38.75.136.137:98/gslb/dsdqpub/btws.m3u8?auth=testpub"
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BINGTUAN/G_BINGTUAN.m3u8"
     },
     {
       "key": "重庆卫视",
-      "ratio": 0.01,
-      "ms": 67,
+      "ratio": 0.02,
+      "ms": 101,
       "h": 0,
-      "url": "http://124.90.45.52:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0"
+      "url": "http://112.99.193.34:9901/tsfile/live/0142_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "东方卫视",
-      "ratio": 0.01,
-      "ms": 95,
+      "ratio": 0.05,
+      "ms": 513,
       "h": 0,
       "url": "http://112.123.243.37:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "东南卫视",
       "ratio": 0.02,
-      "ms": 107,
+      "ms": 101,
       "h": 0,
       "url": "http://live.zohi.tv/video/s10001-fztv-3/index.m3u8"
     },
     {
       "key": "甘肃卫视",
-      "ratio": 0.07,
-      "ms": 214,
+      "ratio": 0.06,
+      "ms": 216,
       "h": 0,
       "url": "https://live.gstv.com.cn/live/oxfhvoy.m3u8"
     },
     {
       "key": "广东卫视",
-      "ratio": 0.01,
-      "ms": 35,
+      "ratio": 0.03,
+      "ms": 145,
       "h": 0,
       "url": "http://124.228.160.201:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "广西卫视",
-      "ratio": 0.01,
-      "ms": 45,
+      "ratio": 0.75,
+      "ms": 3729,
       "h": 0,
       "url": "http://124.90.45.52:9901/tsfile/live/1013_1.m3u8?key=txiptv&playlive=1&authid=0"
     },
     {
       "key": "贵州卫视",
       "ratio": 0.01,
-      "ms": 113,
+      "ms": 134,
       "h": 0,
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_GUIZHOU-HQ/G_GUIZHOU-HQ.m3u8"
     },
     {
       "key": "海南卫视",
       "ratio": 0,
-      "ms": 20,
+      "ms": 18,
       "h": 0,
-      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8"
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HAINAN-HQ/G_HAINAN-HQ.m3u8"
     },
     {
       "key": "河北卫视",
       "ratio": 0.06,
-      "ms": 615,
+      "ms": 622,
       "h": 0,
       "url": "http://219.147.245.238:25480/newlive/live/hls/93/live.m3u8"
     },
     {
       "key": "河南卫视",
       "ratio": 0.02,
-      "ms": 103,
+      "ms": 102,
       "h": 0,
       "url": "http://27.129.145.110:4433/hls/33/index.m3u8"
     },
     {
       "key": "黑龙江卫视",
       "ratio": 0,
-      "ms": 32,
+      "ms": 43,
       "h": 0,
-      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8"
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HEILONGJIANG-HQ/G_HEILONGJIANG-HQ.m3u8"
     },
     {
       "key": "湖北卫视",
       "ratio": 0.01,
-      "ms": 132,
+      "ms": 114,
       "h": 0,
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUBEI-HQ/G_HUBEI-HQ.m3u8"
     },
     {
       "key": "湖南卫视",
-      "ratio": 0.01,
-      "ms": 70,
+      "ratio": 0,
+      "ms": 21,
       "h": 0,
       "url": "http://45.192.97.170:8880/play/265893.m3u8"
     },
     {
       "key": "吉林卫视",
-      "ratio": 0.01,
-      "ms": 61,
+      "ratio": 0,
+      "ms": 19,
       "h": 0,
       "url": "http://45.192.97.170:8880/play/265906.m3u8"
     },
     {
       "key": "江苏卫视",
       "ratio": 0.01,
-      "ms": 108,
+      "ms": 98,
       "h": 0,
       "url": "http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0"
     },
     {
       "key": "江西卫视",
       "ratio": 0.01,
-      "ms": 70,
+      "ms": 122,
       "h": 0,
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JIANGXI-HQ/G_JIANGXI-HQ.m3u8"
     },
     {
       "key": "辽宁卫视",
       "ratio": 0.01,
-      "ms": 105,
+      "ms": 101,
       "h": 0,
       "url": "http://45.192.97.170:8880/play/265896.m3u8"
     },
     {
       "key": "内蒙古卫视",
-      "ratio": 0.07,
-      "ms": 544,
+      "ratio": 0.01,
+      "ms": 70,
       "h": 0,
-      "url": "http://38.75.136.137:98/gslb/dsdqbv/nmgws.m3u8?auth=test20251009"
+      "url": "http://8.138.7.223/so/tool/live/20261201111421_00011.m3u8"
     },
     {
       "key": "宁夏卫视",
-      "ratio": 0.63,
-      "ms": 5825,
+      "ratio": 0,
+      "ms": 39,
       "h": 0,
-      "url": "http://107.150.60.122/live/nxws.m3u8"
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_NINGXIA/G_NINGXIA.m3u8"
     },
     {
       "key": "青海卫视",
-      "ratio": 0.03,
-      "ms": 510,
+      "ratio": 0,
+      "ms": 41,
       "h": 0,
-      "url": "http://107.150.60.122/live/qhws.m3u8"
+      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_QINGHAI/G_QINGHAI.m3u8"
     },
     {
       "key": "三沙卫视",
       "ratio": 0.03,
-      "ms": 103,
+      "ms": 104,
       "h": 0,
       "url": "http://livessws.hnntv.cn/live/ssws_260111hnntv.m3u8"
     },
@@ -303,84 +310,77 @@
       "ratio": 0,
       "ms": 17,
       "h": 0,
-      "url": "http://45.192.97.170:8880/play/265897.m3u8"
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANDONG-HQ/G_SHANDONG-HQ.m3u8"
     },
     {
       "key": "山西卫视",
-      "ratio": 0.01,
-      "ms": 65,
+      "ratio": 0,
+      "ms": 19,
       "h": 0,
       "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHANXI-HQ/G_SHANXI-HQ.m3u8"
     },
     {
       "key": "陕西卫视",
       "ratio": 0,
-      "ms": 25,
+      "ms": 36,
       "h": 0,
       "url": "http://45.192.97.170:8880/play/265898.m3u8"
     },
     {
       "key": "深圳卫视",
-      "ratio": 0.01,
-      "ms": 65,
+      "ratio": 0,
+      "ms": 21,
       "h": 0,
-      "url": "http://45.192.97.170:8880/play/265907.m3u8"
+      "url": "https://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SHENZHEN-HQ/G_SHENZHEN-HQ.m3u8"
     },
     {
       "key": "四川卫视",
       "ratio": 0.01,
-      "ms": 51,
+      "ms": 82,
       "h": 0,
       "url": "http://45.192.97.170:8880/play/265899.m3u8"
     },
     {
       "key": "天津卫视",
       "ratio": 0,
-      "ms": 35,
+      "ms": 24,
       "h": 0,
-      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8"
+      "url": "http://45.192.97.170:8880/play/265900.m3u8"
     },
     {
       "key": "西藏卫视",
-      "ratio": 0.09,
-      "ms": 264,
+      "ratio": 0.14,
+      "ms": 411,
       "h": 0,
       "url": "https://live.vtibet.cn/live/ZYWS20261016.stream.m3u8"
     },
     {
       "key": "新疆卫视",
-      "ratio": 0.01,
-      "ms": 67,
+      "ratio": 0,
+      "ms": 42,
       "h": 0,
       "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_XINJIANG/G_XINJIANG.m3u8"
     },
     {
-      "key": "星空卫视",
-      "ratio": 0.23,
-      "ms": 2258,
-      "h": 0,
-      "url": "http://116.77.33.98:44330/tsfile/live/1012_1.m3u8?key=txiptv&playlive=0&authid=0"
-    },
-    {
       "key": "延边卫视",
-      "ratio": 0.02,
-      "ms": 150,
+      "ratio": 0.01,
+      "ms": 52,
       "h": 0,
-      "url": "http://srs.iyb983.cn/video/CYS/index.m3u8"
+      "url": "https://srs.iyb983.cn/video/CYS/index.m3u8"
     },
     {
       "key": "云南卫视",
       "ratio": 0,
-      "ms": 41,
+      "ms": 22,
       "h": 0,
-      "url": "http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_YUNNAN-HQ/G_YUNNAN-HQ.m3u8"
+      "url": "http://45.192.97.170:8880/play/265901.m3u8"
     },
     {
       "key": "浙江卫视",
       "ratio": 0.01,
-      "ms": 99,
+      "ms": 46,
       "h": 0,
-      "url": "http://45.192.97.170:8880/play/265902.m3u8"
+      "url": "http://45.192.97.170:8880/play/11749.m3u8"
     }
   ]
 }
