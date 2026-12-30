@@ -1,8 +1,8 @@
 /* 自动生成，请勿手改 —— 运行 `python tools/update.py` 更新 */
 window.KPL_DATA = {
   "season": "2027 KPL 春季赛",
-  "updatedAt": "2026-12-30T12:30:15+08:00",
-  "source": "官方赛事数据平台 · 2027年KPL春季赛 + 社区 ics（raw）",
+  "updatedAt": "2026-12-30T12:50:45+08:00",
+  "source": "官方赛事数据平台 · 2027年KPL春季赛 + 社区 ics（jsdelivr）",
   "events": [
     {
       "id": "2026-12-30T1400-api",
