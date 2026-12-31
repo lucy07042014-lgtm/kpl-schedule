@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T12:50:50+08:00",
+ "updatedAt": "2026-12-31T12:30:54+08:00",
  "source": "王者荣耀赛事数据平台（官方）",
  "matches": {
   "2026-10-18|KSG|上海EDG.M": {
@@ -48324,6 +48324,4224 @@
    "home": "北京JDG",
    "away": "北京WB",
    "eventId": "2026-11-14T1730-api"
+  },
+  "2026-12-30|深圳DYG|西安WE": {
+   "matchId": "2026123001",
+   "date": "2026-12-30",
+   "bo": "BO5",
+   "teams": [
+    "深圳DYG",
+    "西安WE"
+   ],
+   "icons": {
+    "深圳DYG": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+    "西安WE": "https://smhtv-pic.tga.qq.com/e4fa78585a052b912d092287814c779b.png"
+   },
+   "score": {
+    "深圳DYG": 3,
+    "西安WE": 2
+   },
+   "winner": "深圳DYG",
+   "finished": true,
+   "live": false,
+   "games": [
+    {
+     "seq": 1,
+     "peak": false,
+     "winCamp": 1,
+     "winner": "深圳DYG",
+     "duration": 1157,
+     "teams": [
+      {
+       "camp": 1,
+       "name": "深圳DYG",
+       "icon": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+       "isWin": true,
+       "kills": 9,
+       "deaths": 1,
+       "assists": 28,
+       "gold": 63147,
+       "towers": 8,
+       "bigDragons": 2,
+       "darkTyrants": 2,
+       "tyrants": 2,
+       "kda": 37
+      },
+      {
+       "camp": 2,
+       "name": "西安WE",
+       "icon": "https://smhtv-pic.tga.qq.com/e4fa78585a052b912d092287814c779b.png",
+       "isWin": false,
+       "kills": 1,
+       "deaths": 9,
+       "assists": 3,
+       "gold": 57027,
+       "towers": 1,
+       "bigDragons": 0,
+       "darkTyrants": 0,
+       "tyrants": 0,
+       "kda": 0.4444
+      }
+     ],
+     "players": [
+      {
+       "camp": 1,
+       "name": "深圳DYG.钎城",
+       "team": "深圳DYG",
+       "hero": "苍",
+       "heroId": 177,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/177.jpg",
+       "kills": 1,
+       "deaths": 0,
+       "assists": 7,
+       "kda": 8,
+       "gold": 14410,
+       "damage": 863467,
+       "damageRate": 0.3544,
+       "partRate": 88.9,
+       "mvp": false,
+       "svp": false,
+       "score": 8.5,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.九幽",
+       "team": "西安WE",
+       "hero": "张飞",
+       "heroId": 171,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/171.jpg",
+       "kills": 0,
+       "deaths": 2,
+       "assists": 1,
+       "kda": 0.5,
+       "gold": 9096,
+       "damage": 71524,
+       "damageRate": 0.0367,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.8,
+       "spell": "雾行千山"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.明崽",
+       "team": "西安WE",
+       "hero": "安琪拉",
+       "heroId": 142,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/142.jpg",
+       "kills": 0,
+       "deaths": 2,
+       "assists": 0,
+       "kda": 0,
+       "gold": 10158,
+       "damage": 251877,
+       "damageRate": 0.1293,
+       "partRate": 0.0,
+       "mvp": false,
+       "svp": false,
+       "score": 3.8,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.文涛",
+       "team": "西安WE",
+       "hero": "夏洛特",
+       "heroId": 536,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 1,
+       "kda": 1,
+       "gold": 12845,
+       "damage": 512919,
+       "damageRate": 0.2634,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.6,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.钟意",
+       "team": "深圳DYG",
+       "hero": "夏侯惇",
+       "heroId": 126,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg",
+       "kills": 4,
+       "deaths": 0,
+       "assists": 2,
+       "kda": 6,
+       "gold": 13244,
+       "damage": 524356,
+       "damageRate": 0.2152,
+       "partRate": 66.7,
+       "mvp": false,
+       "svp": false,
+       "score": 10.4,
+       "spell": "惩击"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.蓝桉",
+       "team": "西安WE",
+       "hero": "莱西奥",
+       "heroId": 545,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/545.jpg",
+       "kills": 1,
+       "deaths": 1,
+       "assists": 0,
+       "kda": 1,
+       "gold": 14451,
+       "damage": 749603,
+       "damageRate": 0.3849,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 6.5,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.秋月",
+       "team": "西安WE",
+       "hero": "大司命",
+       "heroId": 517,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/517.jpg",
+       "kills": 0,
+       "deaths": 3,
+       "assists": 1,
+       "kda": 0.3,
+       "gold": 10477,
+       "damage": 361722,
+       "damageRate": 0.1857,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.7,
+       "spell": "惩击"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.小乐",
+       "team": "深圳DYG",
+       "hero": "曹操",
+       "heroId": 128,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/128.jpg",
+       "kills": 2,
+       "deaths": 1,
+       "assists": 4,
+       "kda": 6,
+       "gold": 14161,
+       "damage": 522430,
+       "damageRate": 0.2144,
+       "partRate": 66.7,
+       "mvp": false,
+       "svp": false,
+       "score": 8.3,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.久酷",
+       "team": "深圳DYG",
+       "hero": "太乙真人",
+       "heroId": 186,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/186.jpg",
+       "kills": 0,
+       "deaths": 0,
+       "assists": 8,
+       "kda": 8,
+       "gold": 9562,
+       "damage": 42820,
+       "damageRate": 0.0176,
+       "partRate": 88.9,
+       "mvp": false,
+       "svp": false,
+       "score": 7.2,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.向鱼",
+       "team": "深圳DYG",
+       "hero": "嬴政",
+       "heroId": 110,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/110.jpg",
+       "kills": 2,
+       "deaths": 0,
+       "assists": 7,
+       "kda": 9,
+       "gold": 11770,
+       "damage": 483605,
+       "damageRate": 0.1985,
+       "partRate": 100.0,
+       "mvp": true,
+       "svp": false,
+       "score": 10.5,
+       "spell": "闪现"
+      }
+     ],
+     "bans": [
+      {
+       "camp": 1,
+       "hero": "沈梦溪",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "鲁班大师",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "钟馗",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/175.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "盾山",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "镜",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/531.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "关羽",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "不知火舞",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/157.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "赵云",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "海月",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/521.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "裴擒虎",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/502.jpg"
+      }
+     ],
+     "picks": [
+      {
+       "camp": 1,
+       "hero": "夏侯惇",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "张飞",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/171.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "莱西奥",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/545.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "太乙真人",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/186.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "苍",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/177.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "安琪拉",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/142.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "夏洛特",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "曹操",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/128.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "嬴政",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/110.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "大司命",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/517.jpg"
+      }
+     ]
+    },
+    {
+     "seq": 2,
+     "peak": false,
+     "winCamp": 2,
+     "winner": "深圳DYG",
+     "duration": 1237,
+     "teams": [
+      {
+       "camp": 1,
+       "name": "西安WE",
+       "icon": "https://smhtv-pic.tga.qq.com/e4fa78585a052b912d092287814c779b.png",
+       "isWin": false,
+       "kills": 12,
+       "deaths": 11,
+       "assists": 30,
+       "gold": 62283,
+       "towers": 5,
+       "bigDragons": 0,
+       "darkTyrants": 2,
+       "tyrants": 1,
+       "kda": 3.8182
+      },
+      {
+       "camp": 2,
+       "name": "深圳DYG",
+       "icon": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+       "isWin": true,
+       "kills": 11,
+       "deaths": 12,
+       "assists": 34,
+       "gold": 59656,
+       "towers": 7,
+       "bigDragons": 1,
+       "darkTyrants": 1,
+       "tyrants": 1,
+       "kda": 3.75
+      }
+     ],
+     "players": [
+      {
+       "camp": 2,
+       "name": "深圳DYG.钎城",
+       "team": "深圳DYG",
+       "hero": "百里守约",
+       "heroId": 196,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/196.jpg",
+       "kills": 8,
+       "deaths": 1,
+       "assists": 3,
+       "kda": 11,
+       "gold": 14503,
+       "damage": 735333,
+       "damageRate": 0.3275,
+       "partRate": 100.0,
+       "mvp": true,
+       "svp": false,
+       "score": 11.2,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "西安WE.九幽",
+       "team": "西安WE",
+       "hero": "太乙真人",
+       "heroId": 186,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/186.jpg",
+       "kills": 0,
+       "deaths": 4,
+       "assists": 9,
+       "kda": 2.3,
+       "gold": 9804,
+       "damage": 63748,
+       "damageRate": 0.0268,
+       "partRate": 75.0,
+       "mvp": false,
+       "svp": false,
+       "score": 6.3,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "深圳DYG.向鱼",
+       "team": "深圳DYG",
+       "hero": "武则天",
+       "heroId": 136,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/136.jpg",
+       "kills": 3,
+       "deaths": 2,
+       "assists": 7,
+       "kda": 5,
+       "gold": 10150,
+       "damage": 351286,
+       "damageRate": 0.1565,
+       "partRate": 90.9,
+       "mvp": false,
+       "svp": false,
+       "score": 6.8,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "西安WE.秋月",
+       "team": "西安WE",
+       "hero": "铠",
+       "heroId": 193,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/193.jpg",
+       "kills": 4,
+       "deaths": 2,
+       "assists": 6,
+       "kda": 5,
+       "gold": 11835,
+       "damage": 500420,
+       "damageRate": 0.2104,
+       "partRate": 83.3,
+       "mvp": false,
+       "svp": true,
+       "score": 9.2,
+       "spell": "惩击"
+      },
+      {
+       "camp": 1,
+       "name": "西安WE.文涛",
+       "team": "西安WE",
+       "hero": "曹操",
+       "heroId": 128,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/128.jpg",
+       "kills": 3,
+       "deaths": 1,
+       "assists": 2,
+       "kda": 5,
+       "gold": 13133,
+       "damage": 553097,
+       "damageRate": 0.2326,
+       "partRate": 41.7,
+       "mvp": false,
+       "svp": false,
+       "score": 7.6,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "西安WE.蓝桉",
+       "team": "西安WE",
+       "hero": "戈娅",
+       "heroId": 548,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/548.jpg",
+       "kills": 3,
+       "deaths": 2,
+       "assists": 5,
+       "kda": 4,
+       "gold": 16203,
+       "damage": 923278,
+       "damageRate": 0.3883,
+       "partRate": 66.7,
+       "mvp": false,
+       "svp": false,
+       "score": 8.9,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "深圳DYG.钟意",
+       "team": "深圳DYG",
+       "hero": "云缨",
+       "heroId": 538,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/538.jpg",
+       "kills": 0,
+       "deaths": 2,
+       "assists": 7,
+       "kda": 3.5,
+       "gold": 15240,
+       "damage": 801978,
+       "damageRate": 0.3572,
+       "partRate": 63.6,
+       "mvp": false,
+       "svp": false,
+       "score": 6.6,
+       "spell": "惩击"
+      },
+      {
+       "camp": 2,
+       "name": "深圳DYG.久酷",
+       "team": "深圳DYG",
+       "hero": "苏烈",
+       "heroId": 194,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg",
+       "kills": 0,
+       "deaths": 4,
+       "assists": 9,
+       "kda": 2.3,
+       "gold": 9339,
+       "damage": 84993,
+       "damageRate": 0.0379,
+       "partRate": 81.8,
+       "mvp": false,
+       "svp": false,
+       "score": 6,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "西安WE.明崽",
+       "team": "西安WE",
+       "hero": "海月",
+       "heroId": 521,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/521.jpg",
+       "kills": 2,
+       "deaths": 2,
+       "assists": 8,
+       "kda": 5,
+       "gold": 11308,
+       "damage": 337465,
+       "damageRate": 0.1419,
+       "partRate": 83.3,
+       "mvp": false,
+       "svp": false,
+       "score": 7.4,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "深圳DYG.小乐",
+       "team": "深圳DYG",
+       "hero": "狂铁",
+       "heroId": 503,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/503.jpg",
+       "kills": 0,
+       "deaths": 3,
+       "assists": 8,
+       "kda": 2.7,
+       "gold": 10424,
+       "damage": 271528,
+       "damageRate": 0.1209,
+       "partRate": 72.7,
+       "mvp": false,
+       "svp": false,
+       "score": 7.6,
+       "spell": "闪现"
+      }
+     ],
+     "bans": [
+      {
+       "camp": 1,
+       "hero": "沈梦溪",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "鲁班大师",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "钟馗",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/175.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "盾山",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "杨戬",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/178.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "裴擒虎",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/502.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "夏侯惇",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "阿古朵",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/533.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "橘右京",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/163.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "赵云",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg"
+      }
+     ],
+     "picks": [
+      {
+       "camp": 1,
+       "hero": "海月",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/521.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "狂铁",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/503.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "苏烈",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "太乙真人",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/186.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "曹操",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/128.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "武则天",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/136.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "百里守约",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/196.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "戈娅",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/548.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "铠",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/193.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "云缨",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/538.jpg"
+      }
+     ]
+    },
+    {
+     "seq": 3,
+     "peak": false,
+     "winCamp": 2,
+     "winner": "西安WE",
+     "duration": 1113,
+     "teams": [
+      {
+       "camp": 1,
+       "name": "深圳DYG",
+       "icon": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+       "isWin": false,
+       "kills": 2,
+       "deaths": 4,
+       "assists": 3,
+       "gold": 56569,
+       "towers": 2,
+       "bigDragons": 0,
+       "darkTyrants": 0,
+       "tyrants": 0,
+       "kda": 1.25
+      },
+      {
+       "camp": 2,
+       "name": "西安WE",
+       "icon": "https://smhtv-pic.tga.qq.com/e4fa78585a052b912d092287814c779b.png",
+       "isWin": true,
+       "kills": 4,
+       "deaths": 2,
+       "assists": 14,
+       "gold": 61649,
+       "towers": 6,
+       "bigDragons": 2,
+       "darkTyrants": 3,
+       "tyrants": 2,
+       "kda": 9
+      }
+     ],
+     "players": [
+      {
+       "camp": 1,
+       "name": "深圳DYG.钎城",
+       "team": "深圳DYG",
+       "hero": "莱西奥",
+       "heroId": 545,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/545.jpg",
+       "kills": 0,
+       "deaths": 0,
+       "assists": 0,
+       "kda": 0,
+       "gold": 14106,
+       "damage": 545380,
+       "damageRate": 0.3549,
+       "partRate": 0.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.8,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.九幽",
+       "team": "西安WE",
+       "hero": "墨子",
+       "heroId": 108,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/108.jpg",
+       "kills": 0,
+       "deaths": 0,
+       "assists": 4,
+       "kda": 4,
+       "gold": 9128,
+       "damage": 95044,
+       "damageRate": 0.0366,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.1,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.文涛",
+       "team": "西安WE",
+       "hero": "司空震",
+       "heroId": 537,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/537.jpg",
+       "kills": 1,
+       "deaths": 2,
+       "assists": 3,
+       "kda": 2,
+       "gold": 13362,
+       "damage": 625762,
+       "damageRate": 0.2409,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 6.1,
+       "spell": "狂暴"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.秋月",
+       "team": "西安WE",
+       "hero": "夏侯惇",
+       "heroId": 126,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg",
+       "kills": 0,
+       "deaths": 0,
+       "assists": 2,
+       "kda": 2,
+       "gold": 11701,
+       "damage": 502637,
+       "damageRate": 0.1935,
+       "partRate": 50.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.4,
+       "spell": "惩击"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.久酷",
+       "team": "深圳DYG",
+       "hero": "少司缘",
+       "heroId": 577,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/577.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 1,
+       "kda": 1,
+       "gold": 9847,
+       "damage": 46618,
+       "damageRate": 0.0303,
+       "partRate": 50.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.2,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.钟意",
+       "team": "深圳DYG",
+       "hero": "大司命",
+       "heroId": 517,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/517.jpg",
+       "kills": 0,
+       "deaths": 2,
+       "assists": 1,
+       "kda": 0.5,
+       "gold": 12409,
+       "damage": 371586,
+       "damageRate": 0.2418,
+       "partRate": 50.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.9,
+       "spell": "惩击"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.小乐",
+       "team": "深圳DYG",
+       "hero": "关羽",
+       "heroId": 140,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg",
+       "kills": 2,
+       "deaths": 1,
+       "assists": 0,
+       "kda": 2,
+       "gold": 10291,
+       "damage": 231464,
+       "damageRate": 0.1506,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.5,
+       "spell": "疾跑"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.明崽",
+       "team": "西安WE",
+       "hero": "王维",
+       "heroId": 138,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/138.jpg",
+       "kills": 1,
+       "deaths": 0,
+       "assists": 3,
+       "kda": 4,
+       "gold": 12018,
+       "damage": 464263,
+       "damageRate": 0.1787,
+       "partRate": 100.0,
+       "mvp": true,
+       "svp": false,
+       "score": 7.9,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.蓝桉",
+       "team": "西安WE",
+       "hero": "敖隐",
+       "heroId": 519,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/519.jpg",
+       "kills": 2,
+       "deaths": 0,
+       "assists": 2,
+       "kda": 4,
+       "gold": 15440,
+       "damage": 909788,
+       "damageRate": 0.3503,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 7.8,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.向鱼",
+       "team": "深圳DYG",
+       "hero": "沈梦溪",
+       "heroId": 312,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg",
+       "kills": 0,
+       "deaths": 0,
+       "assists": 1,
+       "kda": 1,
+       "gold": 9916,
+       "damage": 341595,
+       "damageRate": 0.2223,
+       "partRate": 50.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.9,
+       "spell": "闪现"
+      }
+     ],
+     "bans": [
+      {
+       "camp": 1,
+       "hero": "苏烈",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "鲁班大师",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "钟馗",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/175.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "盾山",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "马超",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/518.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "小乔",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/106.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "公孙离",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/199.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "女娲",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/179.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "夏洛特",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "西施",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/523.jpg"
+      }
+     ],
+     "picks": [
+      {
+       "camp": 1,
+       "hero": "少司缘",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/577.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "夏侯惇",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "敖隐",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/519.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "沈梦溪",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "大司命",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/517.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "墨子",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/108.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "王维",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/138.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "莱西奥",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/545.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "关羽",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "司空震",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/537.jpg"
+      }
+     ]
+    },
+    {
+     "seq": 4,
+     "peak": false,
+     "winCamp": 2,
+     "winner": "西安WE",
+     "duration": 1437,
+     "teams": [
+      {
+       "camp": 1,
+       "name": "深圳DYG",
+       "icon": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+       "isWin": false,
+       "kills": 11,
+       "deaths": 16,
+       "assists": 30,
+       "gold": 72303,
+       "towers": 6,
+       "bigDragons": 2,
+       "darkTyrants": 2,
+       "tyrants": 1,
+       "kda": 2.5625
+      },
+      {
+       "camp": 2,
+       "name": "西安WE",
+       "icon": "https://smhtv-pic.tga.qq.com/e4fa78585a052b912d092287814c779b.png",
+       "isWin": true,
+       "kills": 16,
+       "deaths": 11,
+       "assists": 48,
+       "gold": 80607,
+       "towers": 9,
+       "bigDragons": 1,
+       "darkTyrants": 1,
+       "tyrants": 1,
+       "kda": 5.8182
+      }
+     ],
+     "players": [
+      {
+       "camp": 1,
+       "name": "深圳DYG.小乐",
+       "team": "深圳DYG",
+       "hero": "司空震",
+       "heroId": 537,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/537.jpg",
+       "kills": 4,
+       "deaths": 3,
+       "assists": 2,
+       "kda": 2,
+       "gold": 15693,
+       "damage": 840662,
+       "damageRate": 0.233,
+       "partRate": 54.5,
+       "mvp": false,
+       "svp": false,
+       "score": 7.6,
+       "spell": "狂暴"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.钟意",
+       "team": "深圳DYG",
+       "hero": "赵云",
+       "heroId": 107,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg",
+       "kills": 4,
+       "deaths": 4,
+       "assists": 3,
+       "kda": 1.8,
+       "gold": 16262,
+       "damage": 865241,
+       "damageRate": 0.2398,
+       "partRate": 63.6,
+       "mvp": false,
+       "svp": false,
+       "score": 7.3,
+       "spell": "惩击"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.钎城",
+       "team": "深圳DYG",
+       "hero": "戈娅",
+       "heroId": 548,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/548.jpg",
+       "kills": 2,
+       "deaths": 2,
+       "assists": 6,
+       "kda": 4,
+       "gold": 16431,
+       "damage": 1128885,
+       "damageRate": 0.3129,
+       "partRate": 72.7,
+       "mvp": false,
+       "svp": true,
+       "score": 9.4,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.九幽",
+       "team": "西安WE",
+       "hero": "空空儿",
+       "heroId": 550,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/550.jpg",
+       "kills": 2,
+       "deaths": 2,
+       "assists": 14,
+       "kda": 8,
+       "gold": 12292,
+       "damage": 144505,
+       "damageRate": 0.046,
+       "partRate": 100.0,
+       "mvp": true,
+       "svp": false,
+       "score": 10.1,
+       "spell": "晕眩"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.蓝桉",
+       "team": "西安WE",
+       "hero": "百里守约",
+       "heroId": 196,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/196.jpg",
+       "kills": 5,
+       "deaths": 1,
+       "assists": 5,
+       "kda": 10,
+       "gold": 21566,
+       "damage": 1202482,
+       "damageRate": 0.3829,
+       "partRate": 62.5,
+       "mvp": false,
+       "svp": false,
+       "score": 10,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.久酷",
+       "team": "深圳DYG",
+       "hero": "墨子",
+       "heroId": 108,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/108.jpg",
+       "kills": 0,
+       "deaths": 4,
+       "assists": 10,
+       "kda": 2.5,
+       "gold": 11398,
+       "damage": 244881,
+       "damageRate": 0.0679,
+       "partRate": 90.9,
+       "mvp": false,
+       "svp": false,
+       "score": 6.6,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.明崽",
+       "team": "西安WE",
+       "hero": "武则天",
+       "heroId": 136,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/136.jpg",
+       "kills": 1,
+       "deaths": 4,
+       "assists": 10,
+       "kda": 2.8,
+       "gold": 12689,
+       "damage": 343248,
+       "damageRate": 0.1093,
+       "partRate": 68.8,
+       "mvp": false,
+       "svp": false,
+       "score": 5.4,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.秋月",
+       "team": "西安WE",
+       "hero": "裴擒虎",
+       "heroId": 502,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/502.jpg",
+       "kills": 7,
+       "deaths": 2,
+       "assists": 6,
+       "kda": 6.5,
+       "gold": 19608,
+       "damage": 1076136,
+       "damageRate": 0.3427,
+       "partRate": 81.2,
+       "mvp": false,
+       "svp": false,
+       "score": 9.8,
+       "spell": "惩击"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.文涛",
+       "team": "西安WE",
+       "hero": "项羽",
+       "heroId": 135,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/135.jpg",
+       "kills": 1,
+       "deaths": 2,
+       "assists": 13,
+       "kda": 7,
+       "gold": 14452,
+       "damage": 374220,
+       "damageRate": 0.1192,
+       "partRate": 87.5,
+       "mvp": false,
+       "svp": false,
+       "score": 7.3,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.向鱼",
+       "team": "深圳DYG",
+       "hero": "王维",
+       "heroId": 138,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/138.jpg",
+       "kills": 1,
+       "deaths": 3,
+       "assists": 9,
+       "kda": 3.3,
+       "gold": 12519,
+       "damage": 527961,
+       "damageRate": 0.1463,
+       "partRate": 90.9,
+       "mvp": false,
+       "svp": false,
+       "score": 7,
+       "spell": "闪现"
+      }
+     ],
+     "bans": [
+      {
+       "camp": 1,
+       "hero": "沈梦溪",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "鲁班大师",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "苏烈",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "盾山",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "安琪拉",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/142.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "少司缘",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/577.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "张飞",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/171.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "孙权",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/151.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "海月",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/521.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "苍",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/177.jpg"
+      }
+     ],
+     "picks": [
+      {
+       "camp": 1,
+       "hero": "司空震",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/537.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "武则天",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/136.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "项羽",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/135.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "戈娅",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/548.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "赵云",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "裴擒虎",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/502.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "百里守约",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/196.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "王维",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/138.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "墨子",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/108.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "空空儿",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/550.jpg"
+      }
+     ]
+    },
+    {
+     "seq": 5,
+     "peak": false,
+     "winCamp": 1,
+     "winner": "深圳DYG",
+     "duration": 971,
+     "teams": [
+      {
+       "camp": 1,
+       "name": "深圳DYG",
+       "icon": "https://smhtv-pic.tga.qq.com/221a9ffe2de016e02e146465ed57ce73.png",
+       "isWin": true,
+       "kills": 9,
+       "deaths": 4,
+       "assists": 22,
+       "gold": 50881,
+       "towers": 5,
+       "bigDragons": 1,
+       "darkTyrants": 1,
+       "tyrants": 2,
+       "kda": 7.75
+      },
+      {
+       "camp": 2,
+       "name": "西安WE",
+       "icon": "https://smhtv-pic.tga.qq.com/e4fa78585a052b912d092287814c779b.png",
+       "isWin": false,
+       "kills": 4,
+       "deaths": 9,
+       "assists": 12,
+       "gold": 47641,
+       "towers": 2,
+       "bigDragons": 0,
+       "darkTyrants": 1,
+       "tyrants": 0,
+       "kda": 1.7778
+      }
+     ],
+     "players": [
+      {
+       "camp": 2,
+       "name": "西安WE.秋月",
+       "team": "西安WE",
+       "hero": "哪吒",
+       "heroId": 180,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/180.jpg",
+       "kills": 2,
+       "deaths": 2,
+       "assists": 2,
+       "kda": 2,
+       "gold": 10494,
+       "damage": 401843,
+       "damageRate": 0.2446,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.8,
+       "spell": "惩击"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.明崽",
+       "team": "西安WE",
+       "hero": "小乔",
+       "heroId": 106,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/106.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 4,
+       "kda": 4,
+       "gold": 7532,
+       "damage": 194191,
+       "damageRate": 0.1182,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.4,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.蓝桉",
+       "team": "西安WE",
+       "hero": "元流之子(射手)",
+       "heroId": 584,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/584.jpg",
+       "kills": 2,
+       "deaths": 1,
+       "assists": 1,
+       "kda": 3,
+       "gold": 11490,
+       "damage": 530458,
+       "damageRate": 0.3229,
+       "partRate": 75.0,
+       "mvp": false,
+       "svp": true,
+       "score": 6.7,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.向鱼",
+       "team": "深圳DYG",
+       "hero": "金蝉",
+       "heroId": 540,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/540.jpg",
+       "kills": 2,
+       "deaths": 0,
+       "assists": 6,
+       "kda": 8,
+       "gold": 8571,
+       "damage": 237096,
+       "damageRate": 0.1434,
+       "partRate": 88.9,
+       "mvp": false,
+       "svp": false,
+       "score": 7.6,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.久酷",
+       "team": "深圳DYG",
+       "hero": "盾山",
+       "heroId": 509,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg",
+       "kills": 1,
+       "deaths": 1,
+       "assists": 6,
+       "kda": 7,
+       "gold": 8522,
+       "damage": 52980,
+       "damageRate": 0.0321,
+       "partRate": 77.8,
+       "mvp": false,
+       "svp": false,
+       "score": 5.8,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.钎城",
+       "team": "深圳DYG",
+       "hero": "鲁班七号",
+       "heroId": 112,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/112.jpg",
+       "kills": 5,
+       "deaths": 1,
+       "assists": 3,
+       "kda": 8,
+       "gold": 12848,
+       "damage": 630742,
+       "damageRate": 0.3816,
+       "partRate": 88.9,
+       "mvp": true,
+       "svp": false,
+       "score": 9.1,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.文涛",
+       "team": "西安WE",
+       "hero": "马超",
+       "heroId": 518,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/518.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 2,
+       "kda": 2,
+       "gold": 11157,
+       "damage": 468753,
+       "damageRate": 0.2854,
+       "partRate": 50.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.7,
+       "spell": "疾跑"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.钟意",
+       "team": "深圳DYG",
+       "hero": "铠",
+       "heroId": 193,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/193.jpg",
+       "kills": 1,
+       "deaths": 1,
+       "assists": 7,
+       "kda": 8,
+       "gold": 9704,
+       "damage": 316121,
+       "damageRate": 0.1912,
+       "partRate": 88.9,
+       "mvp": false,
+       "svp": false,
+       "score": 6.4,
+       "spell": "惩击"
+      },
+      {
+       "camp": 1,
+       "name": "深圳DYG.小乐",
+       "team": "深圳DYG",
+       "hero": "夏洛特",
+       "heroId": 536,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 0,
+       "kda": 0,
+       "gold": 11236,
+       "damage": 416006,
+       "damageRate": 0.2517,
+       "partRate": 0.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.3,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "西安WE.九幽",
+       "team": "西安WE",
+       "hero": "钟馗",
+       "heroId": 175,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/175.jpg",
+       "kills": 0,
+       "deaths": 4,
+       "assists": 3,
+       "kda": 0.8,
+       "gold": 6968,
+       "damage": 47431,
+       "damageRate": 0.0289,
+       "partRate": 75.0,
+       "mvp": false,
+       "svp": false,
+       "score": 3.9,
+       "spell": "闪现"
+      }
+     ],
+     "bans": [
+      {
+       "camp": 1,
+       "hero": "苏烈",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "鲁班大师",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "少司缘",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/577.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "项羽",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/135.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "镜",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/531.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "关羽",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "裴擒虎",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/502.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "影",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/558.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "猪八戒",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/511.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "黄忠",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/192.jpg"
+      }
+     ],
+     "picks": [
+      {
+       "camp": 1,
+       "hero": "盾山",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "小乔",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/106.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "钟馗",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/175.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "鲁班七号",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/112.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "金蝉",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/540.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "哪吒",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/180.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "马超",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/518.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "铠",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/193.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "夏洛特",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "元流之子(射手)",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/584.jpg"
+      }
+     ]
+    }
+   ],
+   "key": "2026-12-30|深圳DYG|西安WE",
+   "home": "西安WE",
+   "away": "深圳DYG",
+   "eventId": "2026-12-30T1400-api"
+  },
+  "2026-12-30|成都AG超玩会|长沙TES.A": {
+   "matchId": "2026123002",
+   "date": "2026-12-30",
+   "bo": "BO5",
+   "teams": [
+    "成都AG超玩会",
+    "长沙TES.A"
+   ],
+   "icons": {
+    "长沙TES.A": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+    "成都AG超玩会": "https://smhtv-pic.tga.qq.com/02e0582db3b0766ad6fab97e95743e6c.png"
+   },
+   "score": {
+    "成都AG超玩会": 3,
+    "长沙TES.A": 0
+   },
+   "winner": "成都AG超玩会",
+   "finished": true,
+   "live": false,
+   "games": [
+    {
+     "seq": 1,
+     "peak": false,
+     "winCamp": 2,
+     "winner": "成都AG超玩会",
+     "duration": 744,
+     "teams": [
+      {
+       "camp": 1,
+       "name": "长沙TES.A",
+       "icon": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+       "isWin": false,
+       "kills": 2,
+       "deaths": 8,
+       "assists": 5,
+       "gold": 36297,
+       "towers": 2,
+       "bigDragons": 0,
+       "darkTyrants": 0,
+       "tyrants": 0,
+       "kda": 0.875
+      },
+      {
+       "camp": 2,
+       "name": "成都AG超玩会",
+       "icon": "https://smhtv-pic.tga.qq.com/02e0582db3b0766ad6fab97e95743e6c.png",
+       "isWin": true,
+       "kills": 8,
+       "deaths": 2,
+       "assists": 24,
+       "gold": 44326,
+       "towers": 6,
+       "bigDragons": 1,
+       "darkTyrants": 1,
+       "tyrants": 2,
+       "kda": 16
+      }
+     ],
+     "players": [
+      {
+       "camp": 1,
+       "name": "长沙TES.A小小飞",
+       "team": "长沙TES.A",
+       "hero": "卢雅那",
+       "heroId": 547,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/547.jpg",
+       "kills": 1,
+       "deaths": 2,
+       "assists": 1,
+       "kda": 1,
+       "gold": 8374,
+       "damage": 283194,
+       "damageRate": 0.2402,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "成都AG.染详",
+       "team": "成都AG超玩会",
+       "hero": "云缨",
+       "heroId": 538,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/538.jpg",
+       "kills": 0,
+       "deaths": 0,
+       "assists": 7,
+       "kda": 7,
+       "gold": 9692,
+       "damage": 405630,
+       "damageRate": 0.291,
+       "partRate": 87.5,
+       "mvp": false,
+       "svp": false,
+       "score": 7.4,
+       "spell": "惩击"
+      },
+      {
+       "camp": 2,
+       "name": "成都AG.七",
+       "team": "成都AG超玩会",
+       "hero": "小乔",
+       "heroId": 106,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/106.jpg",
+       "kills": 4,
+       "deaths": 0,
+       "assists": 2,
+       "kda": 6,
+       "gold": 8138,
+       "damage": 219146,
+       "damageRate": 0.1572,
+       "partRate": 75.0,
+       "mvp": false,
+       "svp": false,
+       "score": 7.9,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "长沙TES.A筱雨",
+       "team": "长沙TES.A",
+       "hero": "王维",
+       "heroId": 138,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/138.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 1,
+       "kda": 1,
+       "gold": 6173,
+       "damage": 165364,
+       "damageRate": 0.1403,
+       "partRate": 50.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.5,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "成都AG.大帅",
+       "team": "成都AG超玩会",
+       "hero": "元流之子(辅助)",
+       "heroId": 585,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/585.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 7,
+       "kda": 7,
+       "gold": 6482,
+       "damage": 93385,
+       "damageRate": 0.067,
+       "partRate": 87.5,
+       "mvp": false,
+       "svp": false,
+       "score": 8.1,
+       "spell": "净化"
+      },
+      {
+       "camp": 2,
+       "name": "成都AG.小落",
+       "team": "成都AG超玩会",
+       "hero": "夏洛特",
+       "heroId": 536,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg",
+       "kills": 2,
+       "deaths": 1,
+       "assists": 4,
+       "kda": 6,
+       "gold": 10351,
+       "damage": 329782,
+       "damageRate": 0.2366,
+       "partRate": 75.0,
+       "mvp": true,
+       "svp": false,
+       "score": 9.5,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "成都AG.小麦",
+       "team": "成都AG超玩会",
+       "hero": "敖隐",
+       "heroId": 519,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/519.jpg",
+       "kills": 2,
+       "deaths": 0,
+       "assists": 4,
+       "kda": 6,
+       "gold": 9663,
+       "damage": 345941,
+       "damageRate": 0.2482,
+       "partRate": 75.0,
+       "mvp": false,
+       "svp": false,
+       "score": 8.8,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "长沙TES.A帆帆",
+       "team": "长沙TES.A",
+       "hero": "鲁班大师",
+       "heroId": 525,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg",
+       "kills": 1,
+       "deaths": 3,
+       "assists": 1,
+       "kda": 0.7,
+       "gold": 5172,
+       "damage": 36119,
+       "damageRate": 0.0306,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.2,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "长沙TES.A安凉",
+       "team": "长沙TES.A",
+       "hero": "赵云",
+       "heroId": 107,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg",
+       "kills": 0,
+       "deaths": 2,
+       "assists": 0,
+       "kda": 0,
+       "gold": 7834,
+       "damage": 363704,
+       "damageRate": 0.3085,
+       "partRate": 0.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.1,
+       "spell": "惩击"
+      },
+      {
+       "camp": 1,
+       "name": "长沙TES.A无幻",
+       "team": "长沙TES.A",
+       "hero": "马超",
+       "heroId": 518,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/518.jpg",
+       "kills": 0,
+       "deaths": 0,
+       "assists": 2,
+       "kda": 2,
+       "gold": 8744,
+       "damage": 330465,
+       "damageRate": 0.2803,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 8.7,
+       "spell": "疾跑"
+      }
+     ],
+     "bans": [
+      {
+       "camp": 1,
+       "hero": "夏侯惇",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "海月",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/521.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "沈梦溪",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "黄忠",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/192.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "女娲",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/179.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "猪八戒",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/511.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "海诺",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/563.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "安琪拉",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/142.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "后羿",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/169.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "镜",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/531.jpg"
+      }
+     ],
+     "picks": [
+      {
+       "camp": 1,
+       "hero": "鲁班大师",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "敖隐",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/519.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "元流之子(辅助)",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/585.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "赵云",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "马超",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/518.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "夏洛特",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "小乔",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/106.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "卢雅那",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/547.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "王维",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/138.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "云缨",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/538.jpg"
+      }
+     ]
+    },
+    {
+     "seq": 2,
+     "peak": false,
+     "winCamp": 1,
+     "winner": "成都AG超玩会",
+     "duration": 933,
+     "teams": [
+      {
+       "camp": 1,
+       "name": "成都AG超玩会",
+       "icon": "https://smhtv-pic.tga.qq.com/02e0582db3b0766ad6fab97e95743e6c.png",
+       "isWin": true,
+       "kills": 11,
+       "deaths": 4,
+       "assists": 30,
+       "gold": 54270,
+       "towers": 6,
+       "bigDragons": 1,
+       "darkTyrants": 2,
+       "tyrants": 0,
+       "kda": 10.25
+      },
+      {
+       "camp": 2,
+       "name": "长沙TES.A",
+       "icon": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+       "isWin": false,
+       "kills": 4,
+       "deaths": 11,
+       "assists": 11,
+       "gold": 46166,
+       "towers": 1,
+       "bigDragons": 0,
+       "darkTyrants": 0,
+       "tyrants": 2,
+       "kda": 1.3636
+      }
+     ],
+     "players": [
+      {
+       "camp": 2,
+       "name": "长沙TES.A小小飞",
+       "team": "长沙TES.A",
+       "hero": "戈娅",
+       "heroId": 548,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/548.jpg",
+       "kills": 2,
+       "deaths": 3,
+       "assists": 2,
+       "kda": 1.3,
+       "gold": 11477,
+       "damage": 374352,
+       "damageRate": 0.2649,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.3,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "长沙TES.A筱雨",
+       "team": "长沙TES.A",
+       "hero": "沈梦溪",
+       "heroId": 312,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 3,
+       "kda": 3,
+       "gold": 8402,
+       "damage": 295375,
+       "damageRate": 0.209,
+       "partRate": 75.0,
+       "mvp": false,
+       "svp": true,
+       "score": 7.6,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "成都AG.小麦",
+       "team": "成都AG超玩会",
+       "hero": "艾琳",
+       "heroId": 155,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/155.jpg",
+       "kills": 8,
+       "deaths": 1,
+       "assists": 2,
+       "kda": 10,
+       "gold": 14270,
+       "damage": 663142,
+       "damageRate": 0.3563,
+       "partRate": 90.9,
+       "mvp": true,
+       "svp": false,
+       "score": 12.9,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "长沙TES.A帆帆",
+       "team": "长沙TES.A",
+       "hero": "苏烈",
+       "heroId": 194,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg",
+       "kills": 0,
+       "deaths": 2,
+       "assists": 4,
+       "kda": 2,
+       "gold": 7125,
+       "damage": 89020,
+       "damageRate": 0.063,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.4,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "成都AG.小落",
+       "team": "成都AG超玩会",
+       "hero": "项羽",
+       "heroId": 135,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/135.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 8,
+       "kda": 8,
+       "gold": 8723,
+       "damage": 132364,
+       "damageRate": 0.0711,
+       "partRate": 72.7,
+       "mvp": false,
+       "svp": false,
+       "score": 7.7,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "成都AG.染详",
+       "team": "成都AG超玩会",
+       "hero": "镜",
+       "heroId": 531,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/531.jpg",
+       "kills": 1,
+       "deaths": 1,
+       "assists": 6,
+       "kda": 7,
+       "gold": 13159,
+       "damage": 682159,
+       "damageRate": 0.3665,
+       "partRate": 63.6,
+       "mvp": false,
+       "svp": false,
+       "score": 8.2,
+       "spell": "惩击"
+      },
+      {
+       "camp": 2,
+       "name": "长沙TES.A无幻",
+       "team": "长沙TES.A",
+       "hero": "影",
+       "heroId": 558,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/558.jpg",
+       "kills": 0,
+       "deaths": 3,
+       "assists": 1,
+       "kda": 0.3,
+       "gold": 9775,
+       "damage": 333362,
+       "damageRate": 0.2359,
+       "partRate": 25.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "成都AG.大帅",
+       "team": "成都AG超玩会",
+       "hero": "盾山",
+       "heroId": 509,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg",
+       "kills": 1,
+       "deaths": 0,
+       "assists": 10,
+       "kda": 11,
+       "gold": 8640,
+       "damage": 92953,
+       "damageRate": 0.0499,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 10.3,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "成都AG.七",
+       "team": "成都AG超玩会",
+       "hero": "不知火舞",
+       "heroId": 157,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/157.jpg",
+       "kills": 1,
+       "deaths": 1,
+       "assists": 4,
+       "kda": 5,
+       "gold": 9478,
+       "damage": 290472,
+       "damageRate": 0.1561,
+       "partRate": 45.5,
+       "mvp": false,
+       "svp": false,
+       "score": 6.1,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "长沙TES.A安凉",
+       "team": "长沙TES.A",
+       "hero": "元流之子(坦克)",
+       "heroId": 581,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/581.jpg",
+       "kills": 2,
+       "deaths": 2,
+       "assists": 1,
+       "kda": 1.5,
+       "gold": 9387,
+       "damage": 321033,
+       "damageRate": 0.2272,
+       "partRate": 75.0,
+       "mvp": false,
+       "svp": false,
+       "score": 6.7,
+       "spell": "惩击"
+      }
+     ],
+     "bans": [
+      {
+       "camp": 1,
+       "hero": "夏侯惇",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "鲁班大师",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "张飞",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/171.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "鲁班七号",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/112.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "铠",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/193.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "哪吒",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/180.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "猪八戒",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/511.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "狂铁",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/503.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "大司命",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/517.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "司空震",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/537.jpg"
+      }
+     ],
+     "picks": [
+      {
+       "camp": 1,
+       "hero": "盾山",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "苏烈",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "沈梦溪",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "不知火舞",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/157.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "艾琳",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/155.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "戈娅",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/548.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "元流之子(坦克)",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/581.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "镜",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/531.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "项羽",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/135.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "影",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/558.jpg"
+      }
+     ]
+    },
+    {
+     "seq": 3,
+     "peak": false,
+     "winCamp": 1,
+     "winner": "成都AG超玩会",
+     "duration": 948,
+     "teams": [
+      {
+       "camp": 1,
+       "name": "成都AG超玩会",
+       "icon": "https://smhtv-pic.tga.qq.com/02e0582db3b0766ad6fab97e95743e6c.png",
+       "isWin": true,
+       "kills": 13,
+       "deaths": 2,
+       "assists": 41,
+       "gold": 57493,
+       "towers": 4,
+       "bigDragons": 1,
+       "darkTyrants": 2,
+       "tyrants": 0,
+       "kda": 27
+      },
+      {
+       "camp": 2,
+       "name": "长沙TES.A",
+       "icon": "https://smhtv-pic.tga.qq.com/48f18204fa257197ec49bb6345d14a33.png",
+       "isWin": false,
+       "kills": 2,
+       "deaths": 13,
+       "assists": 2,
+       "gold": 46104,
+       "towers": 2,
+       "bigDragons": 0,
+       "darkTyrants": 0,
+       "tyrants": 2,
+       "kda": 0.3077
+      }
+     ],
+     "players": [
+      {
+       "camp": 2,
+       "name": "长沙TES.A筱雨",
+       "team": "长沙TES.A",
+       "hero": "不知火舞",
+       "heroId": 157,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/157.jpg",
+       "kills": 0,
+       "deaths": 2,
+       "assists": 1,
+       "kda": 0.5,
+       "gold": 7332,
+       "damage": 162145,
+       "damageRate": 0.108,
+       "partRate": 50.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "长沙TES.A无幻",
+       "team": "长沙TES.A",
+       "hero": "司空震",
+       "heroId": 537,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/537.jpg",
+       "kills": 0,
+       "deaths": 4,
+       "assists": 0,
+       "kda": 0,
+       "gold": 10853,
+       "damage": 394782,
+       "damageRate": 0.263,
+       "partRate": 0.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.7,
+       "spell": "狂暴"
+      },
+      {
+       "camp": 2,
+       "name": "长沙TES.A安凉",
+       "team": "长沙TES.A",
+       "hero": "镜",
+       "heroId": 531,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/531.jpg",
+       "kills": 1,
+       "deaths": 3,
+       "assists": 0,
+       "kda": 0.3,
+       "gold": 9416,
+       "damage": 412963,
+       "damageRate": 0.2751,
+       "partRate": 50.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.9,
+       "spell": "惩击"
+      },
+      {
+       "camp": 1,
+       "name": "成都AG.小落",
+       "team": "成都AG超玩会",
+       "hero": "关羽",
+       "heroId": 140,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg",
+       "kills": 2,
+       "deaths": 0,
+       "assists": 11,
+       "kda": 13,
+       "gold": 10576,
+       "damage": 221562,
+       "damageRate": 0.1043,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 9,
+       "spell": "疾跑"
+      },
+      {
+       "camp": 2,
+       "name": "长沙TES.A小小飞",
+       "team": "长沙TES.A",
+       "hero": "敖隐",
+       "heroId": 519,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/519.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 0,
+       "kda": 0,
+       "gold": 11278,
+       "damage": 486319,
+       "damageRate": 0.324,
+       "partRate": 0.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.6,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "成都AG.染详",
+       "team": "成都AG超玩会",
+       "hero": "刀锋宝贝",
+       "heroId": 646,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/646.jpg",
+       "kills": 5,
+       "deaths": 1,
+       "assists": 7,
+       "kda": 12,
+       "gold": 15446,
+       "damage": 968168,
+       "damageRate": 0.4556,
+       "partRate": 92.3,
+       "mvp": false,
+       "svp": false,
+       "score": 9.3,
+       "spell": "惩击"
+      },
+      {
+       "camp": 1,
+       "name": "成都AG.大帅",
+       "team": "成都AG超玩会",
+       "hero": "苏烈",
+       "heroId": 194,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg",
+       "kills": 1,
+       "deaths": 0,
+       "assists": 11,
+       "kda": 12,
+       "gold": 8454,
+       "damage": 53846,
+       "damageRate": 0.0253,
+       "partRate": 92.3,
+       "mvp": false,
+       "svp": false,
+       "score": 8.6,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "成都AG.小麦",
+       "team": "成都AG超玩会",
+       "hero": "苍",
+       "heroId": 177,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/177.jpg",
+       "kills": 4,
+       "deaths": 0,
+       "assists": 6,
+       "kda": 10,
+       "gold": 13041,
+       "damage": 589411,
+       "damageRate": 0.2774,
+       "partRate": 76.9,
+       "mvp": true,
+       "svp": false,
+       "score": 9.6,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "长沙TES.A帆帆",
+       "team": "长沙TES.A",
+       "hero": "少司缘",
+       "heroId": 577,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/577.jpg",
+       "kills": 1,
+       "deaths": 3,
+       "assists": 1,
+       "kda": 0.7,
+       "gold": 7225,
+       "damage": 44674,
+       "damageRate": 0.0298,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.9,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "成都AG.七",
+       "team": "成都AG超玩会",
+       "hero": "沈梦溪",
+       "heroId": 312,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg",
+       "kills": 1,
+       "deaths": 1,
+       "assists": 6,
+       "kda": 7,
+       "gold": 9976,
+       "damage": 292103,
+       "damageRate": 0.1375,
+       "partRate": 53.8,
+       "mvp": false,
+       "svp": false,
+       "score": 6.7,
+       "spell": "闪现"
+      }
+     ],
+     "bans": [
+      {
+       "camp": 1,
+       "hero": "盾山",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "鲁班大师",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "夏侯惇",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "海月",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/521.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "后羿",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/169.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "项羽",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/135.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "杨戬",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/178.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "猪八戒",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/511.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "赵云",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "夏洛特",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg"
+      }
+     ],
+     "picks": [
+      {
+       "camp": 1,
+       "hero": "关羽",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "少司缘",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/577.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "敖隐",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/519.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "苏烈",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "沈梦溪",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "不知火舞",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/157.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "司空震",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/537.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "刀锋宝贝",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/646.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "苍",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/177.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "镜",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/531.jpg"
+      }
+     ]
+    }
+   ],
+   "key": "2026-12-30|成都AG超玩会|长沙TES.A",
+   "home": "成都AG超玩会",
+   "away": "长沙TES.A",
+   "eventId": "2026-12-30T1700-api"
+  },
+  "2026-12-30|北京WB|重庆狼队": {
+   "matchId": "2026123003",
+   "date": "2026-12-30",
+   "bo": "BO5",
+   "teams": [
+    "北京WB",
+    "重庆狼队"
+   ],
+   "icons": {
+    "重庆狼队": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+    "北京WB": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png"
+   },
+   "score": {
+    "北京WB": 1,
+    "重庆狼队": 3
+   },
+   "winner": "重庆狼队",
+   "finished": true,
+   "live": false,
+   "games": [
+    {
+     "seq": 1,
+     "peak": false,
+     "winCamp": 2,
+     "winner": "北京WB",
+     "duration": 1305,
+     "teams": [
+      {
+       "camp": 1,
+       "name": "重庆狼队",
+       "icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+       "isWin": false,
+       "kills": 7,
+       "deaths": 13,
+       "assists": 14,
+       "gold": 67593,
+       "towers": 4,
+       "bigDragons": 2,
+       "darkTyrants": 3,
+       "tyrants": 2,
+       "kda": 1.6154
+      },
+      {
+       "camp": 2,
+       "name": "北京WB",
+       "icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+       "isWin": true,
+       "kills": 13,
+       "deaths": 7,
+       "assists": 37,
+       "gold": 73144,
+       "towers": 8,
+       "bigDragons": 0,
+       "darkTyrants": 0,
+       "tyrants": 0,
+       "kda": 7.1429
+      }
+     ],
+     "players": [
+      {
+       "camp": 1,
+       "name": "重庆狼队.道崽",
+       "team": "重庆狼队",
+       "hero": "戈娅",
+       "heroId": 548,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/548.jpg",
+       "kills": 2,
+       "deaths": 1,
+       "assists": 3,
+       "kda": 5,
+       "gold": 14850,
+       "damage": 765622,
+       "damageRate": 0.2611,
+       "partRate": 71.4,
+       "mvp": false,
+       "svp": false,
+       "score": 6.3,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "北京WB.暖阳",
+       "team": "北京WB",
+       "hero": "哪吒",
+       "heroId": 180,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/180.jpg",
+       "kills": 4,
+       "deaths": 4,
+       "assists": 4,
+       "kda": 2,
+       "gold": 14460,
+       "damage": 579409,
+       "damageRate": 0.2301,
+       "partRate": 61.5,
+       "mvp": false,
+       "svp": false,
+       "score": 6.4,
+       "spell": "惩击"
+      },
+      {
+       "camp": 1,
+       "name": "重庆狼队.昊昊",
+       "team": "重庆狼队",
+       "hero": "不知火舞",
+       "heroId": 157,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/157.jpg",
+       "kills": 0,
+       "deaths": 4,
+       "assists": 4,
+       "kda": 1,
+       "gold": 11458,
+       "damage": 519131,
+       "damageRate": 0.1771,
+       "partRate": 57.1,
+       "mvp": false,
+       "svp": false,
+       "score": 4.7,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "重庆狼队.绝境",
+       "team": "重庆狼队",
+       "hero": "马超",
+       "heroId": 518,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/518.jpg",
+       "kills": 2,
+       "deaths": 1,
+       "assists": 0,
+       "kda": 2,
+       "gold": 17074,
+       "damage": 774290,
+       "damageRate": 0.2641,
+       "partRate": 28.6,
+       "mvp": false,
+       "svp": false,
+       "score": 8.3,
+       "spell": "疾跑"
+      },
+      {
+       "camp": 1,
+       "name": "重庆狼队.皖皖",
+       "team": "重庆狼队",
+       "hero": "杨戬",
+       "heroId": 178,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/178.jpg",
+       "kills": 3,
+       "deaths": 3,
+       "assists": 2,
+       "kda": 1.7,
+       "gold": 14309,
+       "damage": 806685,
+       "damageRate": 0.2752,
+       "partRate": 71.4,
+       "mvp": false,
+       "svp": false,
+       "score": 7.9,
+       "spell": "惩击"
+      },
+      {
+       "camp": 2,
+       "name": "北京WB.梓墨",
+       "team": "北京WB",
+       "hero": "关羽",
+       "heroId": 140,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg",
+       "kills": 1,
+       "deaths": 0,
+       "assists": 8,
+       "kda": 9,
+       "gold": 13575,
+       "damage": 328063,
+       "damageRate": 0.1303,
+       "partRate": 69.2,
+       "mvp": false,
+       "svp": false,
+       "score": 6,
+       "spell": "疾跑"
+      },
+      {
+       "camp": 2,
+       "name": "北京WB.玖欣",
+       "team": "北京WB",
+       "hero": "元流之子(辅助)",
+       "heroId": 585,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/585.jpg",
+       "kills": 0,
+       "deaths": 0,
+       "assists": 12,
+       "kda": 12,
+       "gold": 11701,
+       "damage": 175732,
+       "damageRate": 0.0698,
+       "partRate": 92.3,
+       "mvp": false,
+       "svp": false,
+       "score": 9,
+       "spell": "净化"
+      },
+      {
+       "camp": 2,
+       "name": "北京WB.昭珏",
+       "team": "北京WB",
+       "hero": "莱西奥",
+       "heroId": 545,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/545.jpg",
+       "kills": 8,
+       "deaths": 1,
+       "assists": 4,
+       "kda": 12,
+       "gold": 19896,
+       "damage": 937420,
+       "damageRate": 0.3723,
+       "partRate": 92.3,
+       "mvp": true,
+       "svp": false,
+       "score": 12.6,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "重庆狼队.信",
+       "team": "重庆狼队",
+       "hero": "鲁班大师",
+       "heroId": 525,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg",
+       "kills": 0,
+       "deaths": 4,
+       "assists": 5,
+       "kda": 1.3,
+       "gold": 9902,
+       "damage": 66027,
+       "damageRate": 0.0225,
+       "partRate": 71.4,
+       "mvp": false,
+       "svp": false,
+       "score": 4.7,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "北京WB.听悦",
+       "team": "北京WB",
+       "hero": "沈梦溪",
+       "heroId": 312,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg",
+       "kills": 0,
+       "deaths": 2,
+       "assists": 9,
+       "kda": 4.5,
+       "gold": 13512,
+       "damage": 497062,
+       "damageRate": 0.1974,
+       "partRate": 69.2,
+       "mvp": false,
+       "svp": false,
+       "score": 6.4,
+       "spell": "闪现"
+      }
+     ],
+     "bans": [
+      {
+       "camp": 1,
+       "hero": "夏侯惇",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "盾山",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "敖隐",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/519.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "黄忠",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/192.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "苍",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/177.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "宫本武藏",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/130.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "后羿",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/169.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "大司命",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/517.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "影",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/558.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "猪八戒",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/511.jpg"
+      }
+     ],
+     "picks": [
+      {
+       "camp": 1,
+       "hero": "鲁班大师",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "元流之子(辅助)",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/585.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "沈梦溪",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "杨戬",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/178.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "不知火舞",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/157.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "莱西奥",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/545.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "关羽",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "戈娅",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/548.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "马超",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/518.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "哪吒",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/180.jpg"
+      }
+     ]
+    },
+    {
+     "seq": 2,
+     "peak": false,
+     "winCamp": 2,
+     "winner": "重庆狼队",
+     "duration": 821,
+     "teams": [
+      {
+       "camp": 1,
+       "name": "北京WB",
+       "icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+       "isWin": false,
+       "kills": 1,
+       "deaths": 6,
+       "assists": 3,
+       "gold": 38268,
+       "towers": 0,
+       "bigDragons": 0,
+       "darkTyrants": 0,
+       "tyrants": 0,
+       "kda": 0.6667
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队",
+       "icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+       "isWin": true,
+       "kills": 6,
+       "deaths": 1,
+       "assists": 19,
+       "gold": 48842,
+       "towers": 7,
+       "bigDragons": 1,
+       "darkTyrants": 1,
+       "tyrants": 2,
+       "kda": 25
+      }
+     ],
+     "players": [
+      {
+       "camp": 2,
+       "name": "重庆狼队.昊昊",
+       "team": "重庆狼队",
+       "hero": "海月",
+       "heroId": 521,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/521.jpg",
+       "kills": 1,
+       "deaths": 0,
+       "assists": 5,
+       "kda": 6,
+       "gold": 9062,
+       "damage": 271941,
+       "damageRate": 0.1544,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 7,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队.绝境",
+       "team": "重庆狼队",
+       "hero": "夏洛特",
+       "heroId": 536,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg",
+       "kills": 0,
+       "deaths": 0,
+       "assists": 4,
+       "kda": 4,
+       "gold": 9672,
+       "damage": 325476,
+       "damageRate": 0.1848,
+       "partRate": 66.7,
+       "mvp": false,
+       "svp": false,
+       "score": 6.8,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.听悦",
+       "team": "北京WB",
+       "hero": "武则天",
+       "heroId": 136,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/136.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 0,
+       "kda": 0,
+       "gold": 6241,
+       "damage": 178726,
+       "damageRate": 0.1773,
+       "partRate": 0.0,
+       "mvp": false,
+       "svp": false,
+       "score": 3,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队.皖皖",
+       "team": "重庆狼队",
+       "hero": "大司命",
+       "heroId": 517,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/517.jpg",
+       "kills": 1,
+       "deaths": 0,
+       "assists": 4,
+       "kda": 5,
+       "gold": 11130,
+       "damage": 531630,
+       "damageRate": 0.3018,
+       "partRate": 83.3,
+       "mvp": false,
+       "svp": false,
+       "score": 7.8,
+       "spell": "惩击"
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队.道崽",
+       "team": "重庆狼队",
+       "hero": "孙尚香",
+       "heroId": 111,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/111.jpg",
+       "kills": 4,
+       "deaths": 0,
+       "assists": 2,
+       "kda": 6,
+       "gold": 11869,
+       "damage": 580934,
+       "damageRate": 0.3298,
+       "partRate": 100.0,
+       "mvp": true,
+       "svp": false,
+       "score": 10.4,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.梓墨",
+       "team": "北京WB",
+       "hero": "曹操",
+       "heroId": 128,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/128.jpg",
+       "kills": 0,
+       "deaths": 2,
+       "assists": 1,
+       "kda": 0.5,
+       "gold": 8286,
+       "damage": 241367,
+       "damageRate": 0.2394,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.4,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.暖阳",
+       "team": "北京WB",
+       "hero": "夏侯惇",
+       "heroId": 126,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg",
+       "kills": 0,
+       "deaths": 3,
+       "assists": 1,
+       "kda": 0.3,
+       "gold": 7651,
+       "damage": 229646,
+       "damageRate": 0.2278,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.2,
+       "spell": "惩击"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.昭珏",
+       "team": "北京WB",
+       "hero": "苍",
+       "heroId": 177,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/177.jpg",
+       "kills": 1,
+       "deaths": 0,
+       "assists": 0,
+       "kda": 1,
+       "gold": 9797,
+       "damage": 292888,
+       "damageRate": 0.2905,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 7,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队.信",
+       "team": "重庆狼队",
+       "hero": "太乙真人",
+       "heroId": 186,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/186.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 4,
+       "kda": 4,
+       "gold": 7109,
+       "damage": 51358,
+       "damageRate": 0.0292,
+       "partRate": 66.7,
+       "mvp": false,
+       "svp": false,
+       "score": 5.1,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.玖欣",
+       "team": "北京WB",
+       "hero": "孙膑",
+       "heroId": 118,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/118.jpg",
+       "kills": 0,
+       "deaths": 0,
+       "assists": 1,
+       "kda": 1,
+       "gold": 6293,
+       "damage": 65575,
+       "damageRate": 0.065,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.4,
+       "spell": "治疗术"
+      }
+     ],
+     "bans": [
+      {
+       "camp": 1,
+       "hero": "沈梦溪",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "鲁班大师",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "钟馗",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/175.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "盾山",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "宫本武藏",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/130.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "苏烈",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "阿古朵",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/533.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "元流之子(射手)",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/584.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "墨子",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/108.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "少司缘",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/577.jpg"
+      }
+     ],
+     "picks": [
+      {
+       "camp": 1,
+       "hero": "夏侯惇",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "夏洛特",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/536.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "海月",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/521.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "武则天",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/136.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "曹操",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/128.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "大司命",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/517.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "太乙真人",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/186.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "孙膑",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/118.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "苍",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/177.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "孙尚香",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/111.jpg"
+      }
+     ]
+    },
+    {
+     "seq": 3,
+     "peak": false,
+     "winCamp": 2,
+     "winner": "重庆狼队",
+     "duration": 1287,
+     "teams": [
+      {
+       "camp": 1,
+       "name": "北京WB",
+       "icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+       "isWin": false,
+       "kills": 2,
+       "deaths": 6,
+       "assists": 5,
+       "gold": 63684,
+       "towers": 0,
+       "bigDragons": 0,
+       "darkTyrants": 0,
+       "tyrants": 0,
+       "kda": 1.1667
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队",
+       "icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+       "isWin": true,
+       "kills": 6,
+       "deaths": 2,
+       "assists": 15,
+       "gold": 70255,
+       "towers": 7,
+       "bigDragons": 2,
+       "darkTyrants": 3,
+       "tyrants": 2,
+       "kda": 10.5
+      }
+     ],
+     "players": [
+      {
+       "camp": 2,
+       "name": "重庆狼队.道崽",
+       "team": "重庆狼队",
+       "hero": "敖隐",
+       "heroId": 519,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/519.jpg",
+       "kills": 2,
+       "deaths": 1,
+       "assists": 1,
+       "kda": 3,
+       "gold": 14306,
+       "damage": 624784,
+       "damageRate": 0.2145,
+       "partRate": 50.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.1,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.暖阳",
+       "team": "北京WB",
+       "hero": "裴擒虎",
+       "heroId": 502,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/502.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 1,
+       "kda": 1,
+       "gold": 13935,
+       "damage": 689247,
+       "damageRate": 0.3177,
+       "partRate": 50.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.7,
+       "spell": "惩击"
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队.昊昊",
+       "team": "重庆狼队",
+       "hero": "武则天",
+       "heroId": 136,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/136.jpg",
+       "kills": 1,
+       "deaths": 0,
+       "assists": 4,
+       "kda": 5,
+       "gold": 13080,
+       "damage": 496628,
+       "damageRate": 0.1705,
+       "partRate": 83.3,
+       "mvp": false,
+       "svp": false,
+       "score": 5,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队.信",
+       "team": "重庆狼队",
+       "hero": "夏侯惇",
+       "heroId": 126,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg",
+       "kills": 0,
+       "deaths": 0,
+       "assists": 5,
+       "kda": 5,
+       "gold": 10591,
+       "damage": 148217,
+       "damageRate": 0.0509,
+       "partRate": 83.3,
+       "mvp": false,
+       "svp": false,
+       "score": 5,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.昭珏",
+       "team": "北京WB",
+       "hero": "百里守约",
+       "heroId": 196,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/196.jpg",
+       "kills": 0,
+       "deaths": 0,
+       "assists": 1,
+       "kda": 1,
+       "gold": 14647,
+       "damage": 634587,
+       "damageRate": 0.2925,
+       "partRate": 50.0,
+       "mvp": false,
+       "svp": false,
+       "score": 6.4,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.听悦",
+       "team": "北京WB",
+       "hero": "女娲",
+       "heroId": 179,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/179.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 1,
+       "kda": 1,
+       "gold": 10903,
+       "damage": 379032,
+       "damageRate": 0.1747,
+       "partRate": 50.0,
+       "mvp": false,
+       "svp": false,
+       "score": 5.1,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.梓墨",
+       "team": "北京WB",
+       "hero": "蚩奼",
+       "heroId": 172,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/172.jpg",
+       "kills": 2,
+       "deaths": 2,
+       "assists": 0,
+       "kda": 1,
+       "gold": 13720,
+       "damage": 434706,
+       "damageRate": 0.2004,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 4.7,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队.皖皖",
+       "team": "重庆狼队",
+       "hero": "刀锋宝贝",
+       "heroId": 646,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/646.jpg",
+       "kills": 3,
+       "deaths": 0,
+       "assists": 3,
+       "kda": 6,
+       "gold": 18488,
+       "damage": 1229318,
+       "damageRate": 0.4221,
+       "partRate": 100.0,
+       "mvp": true,
+       "svp": false,
+       "score": 6.9,
+       "spell": "惩击"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.玖欣",
+       "team": "北京WB",
+       "hero": "太乙真人",
+       "heroId": 186,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/186.jpg",
+       "kills": 0,
+       "deaths": 2,
+       "assists": 2,
+       "kda": 1,
+       "gold": 10479,
+       "damage": 31983,
+       "damageRate": 0.0147,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 3.6,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队.绝境",
+       "team": "重庆狼队",
+       "hero": "关羽",
+       "heroId": 140,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg",
+       "kills": 0,
+       "deaths": 1,
+       "assists": 2,
+       "kda": 2,
+       "gold": 13790,
+       "damage": 413635,
+       "damageRate": 0.142,
+       "partRate": 33.3,
+       "mvp": false,
+       "svp": false,
+       "score": 4.5,
+       "spell": "疾跑"
+      }
+     ],
+     "bans": [
+      {
+       "camp": 1,
+       "hero": "沈梦溪",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "鲁班大师",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "钟馗",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/175.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "盾山",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "项羽",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/135.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "墨子",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/108.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "马超",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/518.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "苏烈",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/194.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "公孙离",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/199.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "少司缘",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/577.jpg"
+      }
+     ],
+     "picks": [
+      {
+       "camp": 1,
+       "hero": "裴擒虎",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/502.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "武则天",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/136.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "夏侯惇",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/126.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "女娲",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/179.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "太乙真人",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/186.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "关羽",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/140.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "敖隐",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/519.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "百里守约",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/196.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "蚩奼",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/172.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "刀锋宝贝",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/646.jpg"
+      }
+     ]
+    },
+    {
+     "seq": 4,
+     "peak": false,
+     "winCamp": 2,
+     "winner": "重庆狼队",
+     "duration": 907,
+     "teams": [
+      {
+       "camp": 1,
+       "name": "北京WB",
+       "icon": "https://smhtv-pic.tga.qq.com/75b41b2357febfa17764f8bc1f423d2c.png",
+       "isWin": false,
+       "kills": 6,
+       "deaths": 16,
+       "assists": 21,
+       "gold": 42638,
+       "towers": 2,
+       "bigDragons": 0,
+       "darkTyrants": 1,
+       "tyrants": 1,
+       "kda": 1.6875
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队",
+       "icon": "https://smhtv-pic.tga.qq.com/a85f1428dd1ef3eaeeb5e203f17b9b25.png",
+       "isWin": true,
+       "kills": 16,
+       "deaths": 6,
+       "assists": 45,
+       "gold": 51659,
+       "towers": 6,
+       "bigDragons": 1,
+       "darkTyrants": 0,
+       "tyrants": 1,
+       "kda": 10.1667
+      }
+     ],
+     "players": [
+      {
+       "camp": 1,
+       "name": "北京WB.昭珏",
+       "team": "北京WB",
+       "hero": "艾琳",
+       "heroId": 155,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/155.jpg",
+       "kills": 3,
+       "deaths": 2,
+       "assists": 3,
+       "kda": 3,
+       "gold": 10878,
+       "damage": 488381,
+       "damageRate": 0.3677,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": true,
+       "score": 8.4,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.暖阳",
+       "team": "北京WB",
+       "hero": "赵云",
+       "heroId": 107,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg",
+       "kills": 1,
+       "deaths": 3,
+       "assists": 4,
+       "kda": 1.7,
+       "gold": 10177,
+       "damage": 451137,
+       "damageRate": 0.3396,
+       "partRate": 83.3,
+       "mvp": false,
+       "svp": false,
+       "score": 5.4,
+       "spell": "惩击"
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队.信",
+       "team": "重庆狼队",
+       "hero": "钟馗",
+       "heroId": 175,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/175.jpg",
+       "kills": 2,
+       "deaths": 3,
+       "assists": 10,
+       "kda": 4,
+       "gold": 8000,
+       "damage": 62167,
+       "damageRate": 0.0376,
+       "partRate": 75.0,
+       "mvp": false,
+       "svp": false,
+       "score": 7.4,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队.绝境",
+       "team": "重庆狼队",
+       "hero": "狂铁",
+       "heroId": 503,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/503.jpg",
+       "kills": 0,
+       "deaths": 0,
+       "assists": 12,
+       "kda": 12,
+       "gold": 9958,
+       "damage": 250326,
+       "damageRate": 0.1513,
+       "partRate": 75.0,
+       "mvp": false,
+       "svp": false,
+       "score": 8.1,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队.皖皖",
+       "team": "重庆狼队",
+       "hero": "哪吒",
+       "heroId": 180,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/180.jpg",
+       "kills": 5,
+       "deaths": 3,
+       "assists": 6,
+       "kda": 3.7,
+       "gold": 11845,
+       "damage": 530809,
+       "damageRate": 0.3208,
+       "partRate": 68.8,
+       "mvp": false,
+       "svp": false,
+       "score": 8.2,
+       "spell": "惩击"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.梓墨",
+       "team": "北京WB",
+       "hero": "吕布",
+       "heroId": 123,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/123.jpg",
+       "kills": 0,
+       "deaths": 5,
+       "assists": 5,
+       "kda": 1,
+       "gold": 7741,
+       "damage": 197536,
+       "damageRate": 0.1487,
+       "partRate": 83.3,
+       "mvp": false,
+       "svp": false,
+       "score": 5.4,
+       "spell": "雾行千山"
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队.昊昊",
+       "team": "重庆狼队",
+       "hero": "小乔",
+       "heroId": 106,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/106.jpg",
+       "kills": 2,
+       "deaths": 0,
+       "assists": 11,
+       "kda": 13,
+       "gold": 9986,
+       "damage": 330700,
+       "damageRate": 0.1999,
+       "partRate": 81.2,
+       "mvp": false,
+       "svp": false,
+       "score": 9,
+       "spell": "闪现"
+      },
+      {
+       "camp": 2,
+       "name": "重庆狼队.道崽",
+       "team": "重庆狼队",
+       "hero": "百里守约",
+       "heroId": 196,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/196.jpg",
+       "kills": 7,
+       "deaths": 0,
+       "assists": 6,
+       "kda": 13,
+       "gold": 11870,
+       "damage": 480654,
+       "damageRate": 0.2905,
+       "partRate": 81.2,
+       "mvp": true,
+       "svp": false,
+       "score": 11.8,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.玖欣",
+       "team": "北京WB",
+       "hero": "盾山",
+       "heroId": 509,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg",
+       "kills": 1,
+       "deaths": 4,
+       "assists": 5,
+       "kda": 1.5,
+       "gold": 6759,
+       "damage": 42423,
+       "damageRate": 0.0319,
+       "partRate": 100.0,
+       "mvp": false,
+       "svp": false,
+       "score": 6.4,
+       "spell": "闪现"
+      },
+      {
+       "camp": 1,
+       "name": "北京WB.听悦",
+       "team": "北京WB",
+       "hero": "金蝉",
+       "heroId": 540,
+       "heroIcon": "https://res.edata.qq.com/sgame/static/images/hero/540.jpg",
+       "kills": 1,
+       "deaths": 2,
+       "assists": 4,
+       "kda": 2.5,
+       "gold": 7083,
+       "damage": 148888,
+       "damageRate": 0.1121,
+       "partRate": 83.3,
+       "mvp": false,
+       "svp": false,
+       "score": 5.6,
+       "spell": "闪现"
+      }
+     ],
+     "bans": [
+      {
+       "camp": 1,
+       "hero": "裴擒虎",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/502.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "鲁班大师",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/525.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "沈梦溪",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/312.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "鲁班七号",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/112.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "猪八戒",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/511.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "后羿",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/169.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "刀锋宝贝",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/646.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "莱西奥",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/545.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "司空震",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/537.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "曹操",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/128.jpg"
+      }
+     ],
+     "picks": [
+      {
+       "camp": 1,
+       "hero": "盾山",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/509.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "钟馗",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/175.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "小乔",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/106.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "艾琳",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/155.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "金蝉",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/540.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "哪吒",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/180.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "狂铁",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/503.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "吕布",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/123.jpg"
+      },
+      {
+       "camp": 1,
+       "hero": "赵云",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/107.jpg"
+      },
+      {
+       "camp": 2,
+       "hero": "百里守约",
+       "icon": "https://res.edata.qq.com/sgame/static/images/hero/196.jpg"
+      }
+     ]
+    }
+   ],
+   "key": "2026-12-30|北京WB|重庆狼队",
+   "home": "重庆狼队",
+   "away": "北京WB",
+   "eventId": "2026-12-30T2000-api"
   }
  }
 }
